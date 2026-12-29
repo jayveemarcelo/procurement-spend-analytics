@@ -1,0 +1,1088 @@
+ContractKey,Contract ID,Contract Supplier,Start Date,End Date,Category Team,Renewal
+0,None,None,,,None,None
+1,C-10201,Brenngate Technologies,2023-12-02,2025-12-01,Technology Team,Ended
+2,C-10212,Greskbrook Software,2022-07-30,2025-07-27,Technology Team,Ended
+3,C-10220,Greskbrook Software,2025-07-28,2027-07-27,Technology Team,Not Due Yet
+4,C-10222,Kelmdale Technologies,2023-04-17,2026-04-16,Technology Team,Ended
+5,C-10230,Kelmdale Technologies,2026-04-17,2028-04-16,Technology Team,Not Due Yet
+6,C-10239,Rowenmere Systems,2022-03-04,2025-03-03,Technology Team,Ended
+7,C-10247,Rowenmere Systems,2025-03-04,2028-03-03,Technology Team,Not Due Yet
+8,C-10252,Strelkcroft Systems,2023-01-16,2025-01-15,Technology Team,Ended
+9,C-10257,Strelkcroft Systems,2025-01-16,2028-01-15,Technology Team,Not Due Yet
+10,C-10266,Varrowholt Technologies,2023-12-10,2025-12-09,Technology Team,Ended
+11,C-10271,Varrowholt Technologies,2025-12-10,2027-12-09,Technology Team,Not Due Yet
+12,C-10277,Varrowdale Technologies,2022-12-09,2024-12-08,Technology Team,Ended
+13,C-10289,Varrowdale Technologies,2024-12-09,2026-12-08,Technology Team,Ended
+14,C-10295,Varrowdale Technologies,2026-12-09,2028-12-08,Technology Team,Not Due Yet
+15,C-10300,Zellencroft Cloud,2023-01-27,2026-01-26,Technology Team,Ended
+16,C-10308,Zellencroft Cloud,2026-01-27,2027-01-26,Technology Team,No Decision Yet
+17,C-10317,Strelkstead Technologies,2023-02-08,2026-02-07,Technology Team,Ended
+18,C-10320,Strelkstead Technologies,2026-02-08,2028-02-07,Technology Team,Not Due Yet
+19,C-10331,Hollvarholt Software,2023-03-12,2025-03-11,Technology Team,Ended
+20,C-10335,Hollvarholt Software,2025-03-12,2027-03-11,Technology Team,No Decision Yet
+21,C-10345,Tarrinholt Systems,2023-11-19,2025-11-18,Technology Team,Ended
+22,C-10352,Hollvardale Software,2023-03-06,2026-03-05,Technology Team,Ended
+23,C-10357,Hollvardale Software,2026-03-06,2027-03-05,Technology Team,No Decision Yet
+24,C-10361,Yarrelmoor Networks,2022-03-02,2024-03-01,Technology Team,Ended
+25,C-10373,Yarrelmoor Networks,2024-03-02,2027-03-01,Technology Team,Renewal Agreed
+26,C-10378,Strelkwick Cloud,2023-02-13,2026-02-12,Technology Team,Ended
+27,C-10382,Strelkwick Cloud,2026-02-13,2029-02-12,Technology Team,Not Due Yet
+28,C-10392,Kelmbrook Technologies,2023-05-20,2025-05-19,Technology Team,Ended
+29,C-10399,Kelmbrook Technologies,2025-05-20,2028-05-19,Technology Team,Not Due Yet
+30,C-10403,Varrowmoor Cloud,2023-10-27,2024-10-26,Technology Team,Ended
+31,C-10414,Varrowmoor Cloud,2024-10-27,2027-10-26,Technology Team,Not Due Yet
+32,C-10421,Brennmere Systems,2023-01-29,2025-01-27,Technology Team,Ended
+33,C-10424,Brennmere Systems,2025-01-28,2026-01-27,Technology Team,Ended
+34,C-10431,Brennmere Systems,2026-01-28,2028-01-27,Technology Team,Not Due Yet
+35,C-10438,Brennmoor Technologies,2023-09-06,2026-09-05,Technology Team,Ended
+36,C-10447,Brennmoor Technologies,2026-09-06,2029-09-05,Technology Team,Not Due Yet
+37,C-10454,Nevikdale Networks,2022-05-10,2024-05-09,Technology Team,Ended
+38,C-10462,Nevikdale Networks,2024-05-10,2026-05-09,Technology Team,Ended
+39,C-10469,Nevikdale Networks,2026-05-10,2028-05-09,Technology Team,Not Due Yet
+40,C-10478,Varrowfell Cloud,2023-10-21,2025-10-20,Technology Team,Ended
+41,C-10482,Varrowfell Cloud,2025-10-21,2027-10-20,Technology Team,Not Due Yet
+42,C-10493,Corvinmoor Networks,2023-06-17,2024-06-16,Technology Team,Ended
+43,C-10497,Corvinmoor Networks,2024-06-17,2027-06-16,Technology Team,In Negotiation
+44,C-10503,Ulverlund Networks,2022-04-23,2024-04-22,Technology Team,Ended
+45,C-10511,Ulverlund Networks,2024-04-23,2026-04-22,Technology Team,Ended
+46,C-10520,Ulverlund Networks,2026-04-23,2028-04-22,Technology Team,Not Due Yet
+47,C-10523,Nevikhaven Networks,2023-06-03,2026-06-02,Technology Team,Ended
+48,C-10532,Nevikhaven Networks,2026-06-03,2027-06-02,Technology Team,In Negotiation
+49,C-10541,Lowenstead Technologies,2023-07-02,2025-07-01,Technology Team,Ended
+50,C-10546,Lowenstead Technologies,2025-07-02,2028-07-01,Technology Team,Not Due Yet
+51,C-10550,Farrelvane Software,2023-03-11,2025-03-10,Technology Team,Ended
+52,C-10560,Farrelvane Software,2025-03-11,2027-03-10,Technology Team,No Decision Yet
+53,C-10567,Hollvarmere Systems,2023-05-01,2025-04-30,Technology Team,Ended
+54,C-10573,Hollvarmere Systems,2025-05-01,2027-04-30,Technology Team,In Negotiation
+55,C-10578,Jorrenley Technologies,2023-11-12,2025-11-11,Technology Team,Ended
+56,C-10591,Jorrenley Technologies,2025-11-12,2027-11-11,Technology Team,Not Due Yet
+57,C-10597,Prennvane Networks,2023-11-23,2025-11-22,Technology Team,Ended
+58,C-10605,Prennvane Networks,2025-11-23,2027-11-22,Technology Team,Not Due Yet
+59,C-10607,Ostrelgate Software,2023-08-06,2026-08-05,Technology Team,Ended
+60,C-10617,Ostrelgate Software,2026-08-06,2027-08-05,Technology Team,Not Due Yet
+61,C-10626,Morrinstead Systems,2022-12-11,2024-12-10,Technology Team,Ended
+62,C-10628,Morrinstead Systems,2024-12-11,2027-12-10,Technology Team,Not Due Yet
+63,C-10634,Braskdale Systems,2023-03-29,2025-03-27,Technology Team,Ended
+64,C-10646,Braskdale Systems,2025-03-28,2027-03-27,Technology Team,In Negotiation
+65,C-10650,Morrinwick Systems,2023-05-03,2025-05-02,Technology Team,Ended
+66,C-10659,Morrinwick Systems,2025-05-03,2027-05-02,Technology Team,In Negotiation
+67,C-10667,Isterley Technologies,2023-06-25,2025-06-24,Technology Team,Ended
+68,C-10675,Isterley Technologies,2025-06-25,2026-06-24,Technology Team,Ended
+69,C-10681,Isterley Technologies,2026-06-25,2029-06-24,Technology Team,Not Due Yet
+70,C-10689,Elvanvane Cloud,2023-03-25,2024-03-24,Technology Team,Ended
+71,C-10691,Elvanvane Cloud,2024-03-25,2026-03-24,Technology Team,Ended
+72,C-10701,Elvanvane Cloud,2026-03-25,2028-03-24,Technology Team,Not Due Yet
+73,C-10706,Zellenwick Networks,2023-10-20,2025-10-19,Technology Team,Ended
+74,C-10714,Gresklund Software,2023-08-28,2026-08-27,Technology Team,Ended
+75,C-10722,Gresklund Software,2026-08-28,2027-08-27,Technology Team,Not Due Yet
+76,C-10728,Tarrincroft Cloud,2023-06-15,2025-06-14,Technology Team,Ended
+77,C-10737,Tarrincroft Cloud,2025-06-15,2027-06-14,Technology Team,In Negotiation
+78,C-10741,Caldorhaven Systems,2023-06-14,2024-06-13,Technology Team,Ended
+79,C-10752,Caldorhaven Systems,2024-06-14,2027-06-13,Technology Team,No Decision Yet
+80,C-10755,Vestrinmoor Systems,2023-04-05,2025-04-04,Technology Team,Ended
+81,C-10764,Vestrinmoor Systems,2025-04-05,2028-04-04,Technology Team,Not Due Yet
+82,C-10767,Heskbrook Technologies,2023-06-07,2026-06-06,Technology Team,Ended
+83,C-10778,Heskbrook Technologies,2026-06-07,2029-06-06,Technology Team,Not Due Yet
+84,C-10785,Kelmhaven Networks,2023-09-22,2025-09-21,Technology Team,Ended
+85,C-10788,Kelmhaven Networks,2025-09-22,2027-09-21,Technology Team,Not Due Yet
+86,C-10795,Fenvarhaven Technologies,2023-06-29,2026-06-27,Technology Team,Ended
+87,C-10807,Fenvarhaven Technologies,2026-06-28,2027-06-27,Technology Team,Not Due Yet
+88,C-10813,Lowenmere Networks,2023-02-06,2025-02-05,Technology Team,Ended
+89,C-10822,Lowenmere Networks,2025-02-06,2027-02-05,Technology Team,No Decision Yet
+90,C-10824,Farrelley Technologies,2022-08-16,2025-08-15,Technology Team,Ended
+91,C-10835,Farrelley Technologies,2025-08-16,2027-08-15,Technology Team,Not Due Yet
+92,C-10840,Dorrinbrook Technologies,2022-11-29,2024-11-27,Technology Team,Ended
+93,C-10844,Dorrinbrook Technologies,2024-11-28,2025-11-27,Technology Team,Ended
+94,C-10855,Dorrinbrook Technologies,2025-11-28,2027-11-27,Technology Team,Not Due Yet
+95,C-10861,Isterstead Cloud,2023-07-28,2024-07-27,Technology Team,Ended
+96,C-10867,Isterstead Cloud,2024-07-28,2026-07-27,Technology Team,Ended
+97,C-10875,Isterstead Cloud,2026-07-28,2027-07-27,Technology Team,Not Due Yet
+98,C-10879,Elvancroft Systems,2023-08-08,2024-08-07,Technology Team,Ended
+99,C-10887,Elvancroft Systems,2024-08-08,2027-08-07,Technology Team,Not Due Yet
+100,C-10899,Kestrinfell Networks,2023-06-14,2025-06-13,Technology Team,Ended
+101,C-10901,Kestrinfell Networks,2025-06-14,2026-06-13,Technology Team,Ended
+102,C-10908,Kestrinfell Networks,2026-06-14,2029-06-13,Technology Team,Not Due Yet
+103,C-10917,Emvarwick Networks,2023-04-21,2026-04-20,Technology Team,Ended
+104,C-10925,Emvarwick Networks,2026-04-21,2027-04-20,Technology Team,No Decision Yet
+105,C-10928,Emvarfell Systems,2023-02-07,2025-02-06,Technology Team,Ended
+106,C-10937,Emvarfell Systems,2025-02-07,2027-02-06,Technology Team,In Negotiation
+107,C-10947,Corvinlund Networks,2023-03-25,2025-03-24,Technology Team,Ended
+108,C-10952,Corvinlund Networks,2025-03-25,2027-03-24,Technology Team,Renewal Agreed
+109,C-10956,Hollvarvane Systems,2023-06-15,2025-06-14,Technology Team,Ended
+110,C-10966,Hollvarvane Systems,2025-06-15,2026-06-14,Technology Team,Ended
+111,C-10970,Hollvarvane Systems,2026-06-15,2027-06-14,Technology Team,Renewal Agreed
+112,C-10977,Ostrelstead Networks,2023-04-14,2025-04-13,Technology Team,Ended
+113,C-10987,Ostrelstead Networks,2025-04-14,2028-04-13,Technology Team,Not Due Yet
+114,C-10995,Brenndale Software,2022-07-22,2024-07-21,Technology Team,Ended
+115,C-11002,Brenndale Software,2024-07-22,2026-07-21,Technology Team,Ended
+116,C-11011,Brenndale Software,2026-07-22,2028-07-21,Technology Team,Not Due Yet
+117,C-11013,Varrowgate Cloud,2022-04-02,2024-04-01,Technology Team,Ended
+118,C-11023,Varrowgate Cloud,2024-04-02,2026-04-01,Technology Team,Ended
+119,C-11028,Varrowgate Cloud,2026-04-02,2028-04-01,Technology Team,Not Due Yet
+120,C-11039,Wexenbrook Software,2023-04-15,2024-04-14,Technology Team,Ended
+121,C-11045,Wexenbrook Software,2024-04-15,2025-04-14,Technology Team,Ended
+122,C-11048,Wexenbrook Software,2025-04-15,2028-04-14,Technology Team,Not Due Yet
+123,C-11058,Heskdale Networks,2023-10-19,2025-10-18,Technology Team,Ended
+124,C-11064,Heskdale Networks,2025-10-19,2027-10-18,Technology Team,Not Due Yet
+125,C-11072,Orlenmoor Building Services,2023-10-19,2025-10-18,Facilities Team,Ended
+126,C-11078,Orlenmoor Building Services,2025-10-19,2026-10-18,Facilities Team,Ended
+127,C-11087,Orlenmoor Building Services,2026-10-19,2029-10-18,Facilities Team,Not Due Yet
+128,C-11095,Jorrenbrook Building Services,2022-11-22,2024-11-21,Facilities Team,Ended
+129,C-11098,Jorrenbrook Building Services,2024-11-22,2026-11-21,Facilities Team,Ended
+130,C-11107,Jorrenbrook Building Services,2026-11-22,2028-11-21,Facilities Team,Not Due Yet
+131,C-11113,Ostreldale Properties,2022-05-19,2024-05-18,Facilities Team,Ended
+132,C-11118,Ostreldale Properties,2024-05-19,2025-05-18,Facilities Team,Ended
+133,C-11127,Ostreldale Properties,2025-05-19,2027-05-18,Facilities Team,No Decision Yet
+134,C-11132,Dreskfell Facilities,2023-11-15,2026-11-14,Facilities Team,Ended
+135,C-11144,Dreskfell Facilities,2026-11-15,2028-11-14,Facilities Team,Not Due Yet
+136,C-11149,Selwendale Properties,2022-09-13,2024-09-12,Facilities Team,Ended
+137,C-11152,Selwendale Properties,2024-09-13,2026-09-12,Facilities Team,Ended
+138,C-11160,Selwendale Properties,2026-09-13,2027-09-12,Facilities Team,Not Due Yet
+139,C-11166,Varrowley Building Services,2022-05-20,2025-05-19,Facilities Team,Ended
+140,C-11173,Varrowley Building Services,2025-05-20,2028-05-19,Facilities Team,Not Due Yet
+141,C-11184,Brennlund Building Services,2022-04-17,2025-04-16,Facilities Team,Ended
+142,C-11193,Brennlund Building Services,2025-04-17,2026-04-16,Facilities Team,Ended
+143,C-11199,Brennlund Building Services,2026-04-17,2027-04-16,Facilities Team,Renewal Agreed
+144,C-11205,Garrowgate Facilities,2023-07-29,2025-07-27,Facilities Team,Ended
+145,C-11213,Garrowgate Facilities,2025-07-28,2026-07-27,Facilities Team,Ended
+146,C-11221,Garrowgate Facilities,2026-07-28,2027-07-27,Facilities Team,Not Due Yet
+147,C-11223,Ostrelholt Building Services,2022-05-16,2024-05-15,Facilities Team,Ended
+148,C-11231,Ostrelholt Building Services,2024-05-16,2025-05-15,Facilities Team,Ended
+149,C-11242,Ostrelholt Building Services,2025-05-16,2028-05-15,Facilities Team,Not Due Yet
+150,C-11243,Kestrinley Facilities,2022-05-24,2024-05-23,Facilities Team,Ended
+151,C-11253,Kestrinley Facilities,2024-05-24,2025-05-23,Facilities Team,Ended
+152,C-11262,Kestrinley Facilities,2025-05-24,2026-05-23,Facilities Team,Ended
+153,C-11268,Kestrinley Facilities,2026-05-24,2028-05-23,Facilities Team,Not Due Yet
+154,C-11276,Isterwick Properties,2022-02-13,2024-02-12,Facilities Team,Ended
+155,C-11284,Isterwick Properties,2024-02-13,2025-02-12,Facilities Team,Ended
+156,C-11288,Isterwick Properties,2025-02-13,2027-02-12,Facilities Team,No Decision Yet
+157,C-11295,Pellincroft Utilities,2022-11-30,2024-11-27,Facilities Team,Ended
+158,C-11305,Pellincroft Utilities,2024-11-28,2027-11-27,Facilities Team,Not Due Yet
+159,C-11310,Kelmholt Properties,2022-03-28,2024-03-27,Facilities Team,Ended
+160,C-11316,Kelmholt Properties,2024-03-28,2026-03-27,Facilities Team,Ended
+161,C-11324,Kelmholt Properties,2026-03-28,2027-03-27,Facilities Team,In Negotiation
+162,C-11332,Kelmstead Facilities,2022-02-12,2024-02-11,Facilities Team,Ended
+163,C-11334,Kelmstead Facilities,2024-02-12,2026-02-11,Facilities Team,Ended
+164,C-11341,Kelmstead Facilities,2026-02-12,2028-02-11,Facilities Team,Not Due Yet
+165,C-11352,Prennholt Facilities,2022-07-16,2024-07-15,Facilities Team,Ended
+166,C-11361,Prennholt Facilities,2024-07-16,2025-07-15,Facilities Team,Ended
+167,C-11366,Prennholt Facilities,2025-07-16,2027-07-15,Facilities Team,Not Due Yet
+168,C-11370,Tarrinlund Properties,2022-09-28,2024-09-27,Facilities Team,Ended
+169,C-11376,Tarrinlund Properties,2024-09-28,2026-09-27,Facilities Team,Ended
+170,C-11389,Tarrinlund Properties,2026-09-28,2028-09-27,Facilities Team,Not Due Yet
+171,C-11393,Nevikley Utilities,2023-08-11,2024-08-10,Facilities Team,Ended
+172,C-11398,Nevikley Utilities,2024-08-11,2025-08-10,Facilities Team,Ended
+173,C-11409,Nevikley Utilities,2025-08-11,2026-08-10,Facilities Team,Ended
+174,C-11417,Nevikley Utilities,2026-08-11,2029-08-10,Facilities Team,Not Due Yet
+175,C-11423,Rowenlund Utilities,2023-01-17,2026-01-16,Facilities Team,Ended
+176,C-11426,Rowenlund Utilities,2026-01-17,2028-01-16,Facilities Team,Not Due Yet
+177,C-11436,Merrowley Properties,2023-07-12,2025-07-11,Facilities Team,Ended
+178,C-11442,Merrowley Properties,2025-07-12,2027-07-11,Facilities Team,Not Due Yet
+179,C-11450,Heskhaven Utilities,2023-09-18,2026-09-17,Facilities Team,Ended
+180,C-11456,Heskhaven Utilities,2026-09-18,2028-09-17,Facilities Team,Not Due Yet
+181,C-11466,Wexenholt Utilities,2022-10-13,2025-10-12,Facilities Team,Ended
+182,C-11467,Wexenholt Utilities,2025-10-13,2026-10-12,Facilities Team,Ended
+183,C-11477,Wexenholt Utilities,2026-10-13,2028-10-12,Facilities Team,Not Due Yet
+184,C-11482,Kelmmoor Facilities,2023-05-06,2024-05-05,Facilities Team,Ended
+185,C-11491,Kelmmoor Facilities,2024-05-06,2025-05-05,Facilities Team,Ended
+186,C-11497,Kelmmoor Facilities,2025-05-06,2028-05-05,Facilities Team,Not Due Yet
+187,C-11508,Tarrinhaven Building Services,2022-04-07,2024-04-06,Facilities Team,Ended
+188,C-11509,Tarrinhaven Building Services,2024-04-07,2027-04-06,Facilities Team,In Negotiation
+189,C-11521,Caldorlund Facilities,2022-12-22,2024-12-21,Facilities Team,Ended
+190,C-11523,Caldorlund Facilities,2024-12-22,2026-12-21,Facilities Team,Ended
+191,C-11531,Caldorlund Facilities,2026-12-22,2027-12-21,Facilities Team,Not Due Yet
+192,C-11541,Wexenstead Facilities,2023-11-02,2025-11-01,Facilities Team,Ended
+193,C-11547,Selwenlund Building Services,2023-03-19,2025-03-18,Facilities Team,Ended
+194,C-11553,Selwenlund Building Services,2025-03-19,2026-03-18,Facilities Team,Ended
+195,C-11559,Selwenlund Building Services,2026-03-19,2028-03-18,Facilities Team,Not Due Yet
+196,C-11571,Thorrendale Properties,2022-12-01,2025-11-30,Facilities Team,Ended
+197,C-11578,Thorrendale Properties,2025-12-01,2027-11-30,Facilities Team,Not Due Yet
+198,C-11585,Varrowvane Facilities,2023-08-13,2025-08-12,Facilities Team,Ended
+199,C-11592,Varrowvane Facilities,2025-08-13,2027-08-12,Facilities Team,Not Due Yet
+200,C-11595,Vestrinlund Facilities,2023-10-29,2024-10-27,Facilities Team,Ended
+201,C-11603,Vestrinlund Facilities,2024-10-28,2026-10-27,Facilities Team,Ended
+202,C-11607,Vestrinlund Facilities,2026-10-28,2027-10-27,Facilities Team,Not Due Yet
+203,C-11620,Greskholt Facilities,2022-07-20,2025-07-19,Facilities Team,Ended
+204,C-11626,Greskholt Facilities,2025-07-20,2027-07-19,Facilities Team,Not Due Yet
+205,C-11632,Lathenley Building Services,2022-10-23,2025-10-22,Facilities Team,Ended
+206,C-11635,Lathenley Building Services,2025-10-23,2026-10-22,Facilities Team,Ended
+207,C-11646,Lathenley Building Services,2026-10-23,2027-10-22,Facilities Team,Not Due Yet
+208,C-11650,Greskdale Properties,2022-07-08,2025-07-07,Facilities Team,Ended
+209,C-11662,Greskdale Properties,2025-07-08,2026-07-07,Facilities Team,Ended
+210,C-11665,Greskdale Properties,2026-07-08,2029-07-07,Facilities Team,Not Due Yet
+211,C-11675,Zellenholt Facilities,2023-08-20,2026-08-19,Facilities Team,Ended
+212,C-11678,Zellenholt Facilities,2026-08-20,2029-08-19,Facilities Team,Not Due Yet
+213,C-11688,Heskley Properties,2023-03-25,2025-03-24,Facilities Team,Ended
+214,C-11694,Heskley Properties,2025-03-25,2027-03-24,Facilities Team,No Decision Yet
+215,C-11701,Ulverfell Utilities,2023-04-05,2025-04-04,Facilities Team,Ended
+216,C-11708,Ulverfell Utilities,2025-04-05,2027-04-04,Facilities Team,No Decision Yet
+217,C-11714,Lathenmoor Facilities,2022-03-09,2024-03-08,Facilities Team,Ended
+218,C-11722,Lathenmoor Facilities,2024-03-09,2027-03-08,Facilities Team,In Negotiation
+219,C-11727,Fenvardale Facilities,2023-04-16,2024-04-15,Facilities Team,Ended
+220,C-11739,Fenvardale Facilities,2024-04-16,2025-04-15,Facilities Team,Ended
+221,C-11741,Fenvardale Facilities,2025-04-16,2028-04-15,Facilities Team,Not Due Yet
+222,C-11750,Ostrelfell Properties,2023-10-05,2024-10-04,Facilities Team,Ended
+223,C-11756,Ostrelfell Properties,2024-10-05,2026-10-04,Facilities Team,Ended
+224,C-11763,Ostrelfell Properties,2026-10-05,2027-10-04,Facilities Team,Not Due Yet
+225,C-11774,Selwenvane Properties,2023-03-09,2026-03-08,Facilities Team,Ended
+226,C-11776,Selwenvane Properties,2026-03-09,2027-03-08,Facilities Team,In Negotiation
+227,C-11784,Orlenstead Facilities,2022-12-05,2024-12-04,Facilities Team,Ended
+228,C-11793,Orlenstead Facilities,2024-12-05,2026-12-04,Facilities Team,Ended
+229,C-11801,Orlenstead Facilities,2026-12-05,2027-12-04,Facilities Team,Not Due Yet
+230,C-11805,Strelkhaven Facilities,2023-11-10,2024-11-09,Facilities Team,Ended
+231,C-11815,Strelkhaven Facilities,2024-11-10,2026-11-09,Facilities Team,Ended
+232,C-11821,Strelkhaven Facilities,2026-11-10,2027-11-09,Facilities Team,Not Due Yet
+233,C-11827,Morrinmoor Building Services,2023-05-10,2025-05-09,Facilities Team,Ended
+234,C-11837,Morrinmoor Building Services,2025-05-10,2027-05-09,Facilities Team,In Negotiation
+235,C-11844,Kelmley Building Services,2022-02-18,2025-02-17,Facilities Team,Ended
+236,C-11851,Kelmley Building Services,2025-02-18,2027-02-17,Facilities Team,No Decision Yet
+237,C-11855,Merrowmere Facilities,2023-11-03,2025-11-02,Facilities Team,Ended
+238,C-11862,Merrowmere Facilities,2025-11-03,2028-11-02,Facilities Team,Not Due Yet
+239,C-11868,Nevikholt Properties,2023-12-09,2026-12-08,Facilities Team,Ended
+240,C-11873,Nevikholt Properties,2026-12-09,2027-12-08,Facilities Team,Not Due Yet
+241,C-11883,Lathenlund Utilities,2022-12-29,2024-12-27,Facilities Team,Ended
+242,C-11891,Lathenlund Utilities,2024-12-28,2027-12-27,Facilities Team,Not Due Yet
+243,C-11899,Garrowcroft Properties,2023-02-03,2026-02-02,Facilities Team,Ended
+244,C-11904,Garrowcroft Properties,2026-02-03,2029-02-02,Facilities Team,Not Due Yet
+245,C-11909,Lowenley Properties,2022-12-17,2024-12-16,Facilities Team,Ended
+246,C-11919,Lowenley Properties,2024-12-17,2027-12-16,Facilities Team,Not Due Yet
+247,C-11926,Varrowmere Utilities,2023-11-24,2025-11-23,Facilities Team,Ended
+248,C-11934,Varrowmere Utilities,2025-11-24,2026-11-23,Facilities Team,Ended
+249,C-11937,Varrowmere Utilities,2026-11-24,2027-11-23,Facilities Team,Not Due Yet
+250,C-11947,Thorrenfell Properties,2022-11-17,2024-11-16,Facilities Team,Ended
+251,C-11954,Thorrenfell Properties,2024-11-17,2025-11-16,Facilities Team,Ended
+252,C-11963,Wexencroft Utilities,2023-08-11,2025-08-10,Facilities Team,Ended
+253,C-11966,Wexencroft Utilities,2025-08-11,2027-08-10,Facilities Team,Not Due Yet
+254,C-11971,Elvanstead Properties,2022-08-18,2024-08-17,Facilities Team,Ended
+255,C-11981,Elvanstead Properties,2024-08-18,2025-08-17,Facilities Team,Ended
+256,C-11990,Elvanstead Properties,2025-08-18,2026-08-17,Facilities Team,Ended
+257,C-11992,Elvanstead Properties,2026-08-18,2028-08-17,Facilities Team,Not Due Yet
+258,C-12001,Lathenholt Building Services,2023-01-03,2025-01-02,Facilities Team,Ended
+259,C-12012,Lathenholt Building Services,2025-01-03,2027-01-02,Facilities Team,No Decision Yet
+260,C-12015,Farreldale Building Services,2023-09-27,2025-09-26,Facilities Team,Ended
+261,C-12023,Farreldale Building Services,2025-09-27,2026-09-26,Facilities Team,Ended
+262,C-12029,Farreldale Building Services,2026-09-27,2028-09-26,Facilities Team,Not Due Yet
+263,C-12035,Garrowvane Consulting,2022-12-07,2024-12-06,Services Team,Ended
+264,C-12041,Garrowvane Consulting,2024-12-07,2027-12-06,Services Team,Not Due Yet
+265,C-12052,Quorrenfell Advisory,2022-05-22,2024-05-21,Services Team,Ended
+266,C-12056,Quorrenfell Advisory,2024-05-22,2026-05-21,Services Team,Ended
+267,C-12065,Quorrenfell Advisory,2026-05-22,2027-05-21,Services Team,In Negotiation
+268,C-12074,Garrowlund Consulting,2023-02-22,2026-02-21,Services Team,Ended
+269,C-12080,Garrowlund Consulting,2026-02-22,2028-02-21,Services Team,Not Due Yet
+270,C-12087,Emvargate Engineering,2023-05-05,2026-05-04,Services Team,Ended
+271,C-12094,Emvargate Engineering,2026-05-05,2029-05-04,Services Team,Not Due Yet
+272,C-12097,Wexenley Partners,2022-12-24,2024-12-23,Services Team,Ended
+273,C-12110,Wexenley Partners,2024-12-24,2027-12-23,Services Team,Not Due Yet
+274,C-12116,Dreskstead Partners,2022-03-01,2024-02-29,Services Team,Ended
+275,C-12118,Dreskstead Partners,2024-03-01,2026-02-28,Services Team,Ended
+276,C-12125,Dreskstead Partners,2026-03-01,2027-02-28,Services Team,No Decision Yet
+277,C-12138,Dreskmoor Advisory,2022-09-13,2024-09-12,Services Team,Ended
+278,C-12140,Dreskmoor Advisory,2024-09-13,2025-09-12,Services Team,Ended
+279,C-12151,Dreskmoor Advisory,2025-09-13,2026-09-12,Services Team,Ended
+280,C-12155,Dreskmoor Advisory,2026-09-13,2028-09-12,Services Team,Not Due Yet
+281,C-12164,Corvingate Consulting,2023-04-04,2025-04-03,Services Team,Ended
+282,C-12170,Corvingate Consulting,2025-04-04,2027-04-03,Services Team,No Decision Yet
+283,C-12174,Kestrinmoor Engineering,2023-08-30,2025-08-27,Services Team,Ended
+284,C-12184,Kestrinmoor Engineering,2025-08-28,2027-08-27,Services Team,Not Due Yet
+285,C-12190,Prenncroft Engineering,2022-12-20,2024-12-19,Services Team,Ended
+286,C-12198,Prenncroft Engineering,2024-12-20,2026-12-19,Services Team,Ended
+287,C-12205,Prenncroft Engineering,2026-12-20,2029-12-19,Services Team,Not Due Yet
+288,C-12215,Vestrinvane Engineering,2023-05-23,2026-05-22,Services Team,Ended
+289,C-12219,Vestrinvane Engineering,2026-05-23,2029-05-22,Services Team,Not Due Yet
+290,C-12226,Isterholt Partners,2023-03-15,2025-03-14,Services Team,Ended
+291,C-12231,Isterholt Partners,2025-03-15,2027-03-14,Services Team,No Decision Yet
+292,C-12242,Tarrinvane Consulting,2022-06-06,2025-06-05,Services Team,Ended
+293,C-12245,Tarrinvane Consulting,2025-06-06,2026-06-05,Services Team,Ended
+294,C-12256,Tarrinvane Consulting,2026-06-06,2028-06-05,Services Team,Not Due Yet
+295,C-12263,Strelkmere Consulting,2022-09-05,2024-09-04,Services Team,Ended
+296,C-12270,Strelkmere Consulting,2024-09-05,2025-09-04,Services Team,Ended
+297,C-12277,Strelkmere Consulting,2025-09-05,2026-09-04,Services Team,Ended
+298,C-12280,Strelkmere Consulting,2026-09-05,2027-09-04,Services Team,Not Due Yet
+299,C-12291,Dresklund Advisory,2023-02-12,2026-02-11,Services Team,Ended
+300,C-12296,Dresklund Advisory,2026-02-12,2027-02-11,Services Team,In Negotiation
+301,C-12302,Strelkholt Partners,2022-06-22,2024-06-21,Services Team,Ended
+302,C-12312,Strelkholt Partners,2024-06-22,2026-06-21,Services Team,Ended
+303,C-12319,Strelkholt Partners,2026-06-22,2028-06-21,Services Team,Not Due Yet
+304,C-12324,Thorrenstead Engineering,2023-08-14,2025-08-13,Services Team,Ended
+305,C-12328,Thorrenstead Engineering,2025-08-14,2026-08-13,Services Team,Ended
+306,C-12341,Jorrenmoor Advisory,2023-01-29,2024-01-27,Services Team,Ended
+307,C-12343,Jorrenmoor Advisory,2024-01-28,2026-01-27,Services Team,Ended
+308,C-12355,Jorrenmoor Advisory,2026-01-28,2028-01-27,Services Team,Not Due Yet
+309,C-12357,Jorrendale Engineering,2022-10-20,2025-10-19,Services Team,Ended
+310,C-12364,Jorrendale Engineering,2025-10-20,2027-10-19,Services Team,Not Due Yet
+311,C-12370,Orlenbrook Partners,2022-09-27,2024-09-26,Services Team,Ended
+312,C-12379,Orlenbrook Partners,2024-09-27,2026-09-26,Services Team,Ended
+313,C-12388,Orlenbrook Partners,2026-09-27,2027-09-26,Services Team,Not Due Yet
+314,C-12394,Greskhaven Partners,2023-05-03,2025-05-02,Services Team,Ended
+315,C-12401,Greskhaven Partners,2025-05-03,2027-05-02,Services Team,No Decision Yet
+316,C-12405,Isterdale Partners,2022-12-10,2024-12-09,Services Team,Ended
+317,C-12417,Isterdale Partners,2024-12-10,2025-12-09,Services Team,Ended
+318,C-12420,Isterdale Partners,2025-12-10,2027-12-09,Services Team,Not Due Yet
+319,C-12429,Dreskdale Partners,2022-08-23,2024-08-22,Services Team,Ended
+320,C-12433,Dreskdale Partners,2024-08-23,2025-08-22,Services Team,Ended
+321,C-12444,Dreskdale Partners,2025-08-23,2027-08-22,Services Team,Not Due Yet
+322,C-12448,Vestrincroft Engineering,2022-11-11,2025-11-10,Services Team,Ended
+323,C-12459,Vestrincroft Engineering,2025-11-11,2027-11-10,Services Team,Not Due Yet
+324,C-12464,Quorrengate Advisory,2023-09-23,2024-09-22,Services Team,Ended
+325,C-12468,Quorrengate Advisory,2024-09-23,2027-09-22,Services Team,Not Due Yet
+326,C-12477,Orlenley Consulting,2023-10-27,2025-10-26,Services Team,Ended
+327,C-12488,Orlenley Consulting,2025-10-27,2027-10-26,Services Team,Not Due Yet
+328,C-12491,Heskmere Consulting,2023-06-08,2024-06-07,Services Team,Ended
+329,C-12499,Heskmere Consulting,2024-06-08,2027-06-07,Services Team,In Negotiation
+330,C-12505,Selwenholt Partners,2022-04-17,2024-04-16,Services Team,Ended
+331,C-12514,Selwenholt Partners,2024-04-17,2025-04-16,Services Team,Ended
+332,C-12517,Selwenholt Partners,2025-04-17,2027-04-16,Services Team,In Negotiation
+333,C-12530,Kestrinvane Consulting,2023-12-09,2024-12-08,Services Team,Ended
+334,C-12536,Kestrinvane Consulting,2024-12-09,2026-12-08,Services Team,Ended
+335,C-12544,Hollvarley Consulting,2022-09-30,2024-09-27,Services Team,Ended
+336,C-12551,Hollvarley Consulting,2024-09-28,2026-09-27,Services Team,Ended
+337,C-12554,Hollvarley Consulting,2026-09-28,2029-09-27,Services Team,Not Due Yet
+338,C-12564,Vestrinmere Advisory,2022-09-25,2024-09-24,Services Team,Ended
+339,C-12567,Vestrinmere Advisory,2024-09-25,2026-09-24,Services Team,Ended
+340,C-12573,Vestrinmere Advisory,2026-09-25,2027-09-24,Services Team,Not Due Yet
+341,C-12583,Fenvarstead Engineering,2022-07-26,2024-07-25,Services Team,Ended
+342,C-12589,Fenvarstead Engineering,2024-07-26,2025-07-25,Services Team,Ended
+343,C-12600,Fenvarstead Engineering,2025-07-26,2026-07-25,Services Team,Ended
+344,C-12601,Fenvarstead Engineering,2026-07-26,2029-07-25,Services Team,Not Due Yet
+345,C-12611,Corvinstead Advisory,2023-11-18,2026-11-17,Services Team,Ended
+346,C-12615,Corvinstead Advisory,2026-11-18,2028-11-17,Services Team,Not Due Yet
+347,C-12623,Brennwick Engineering,2022-07-02,2025-07-01,Services Team,Ended
+348,C-12631,Brennwick Engineering,2025-07-02,2028-07-01,Services Team,Not Due Yet
+349,C-12642,Greskvane Partners,2023-10-02,2025-10-01,Services Team,Ended
+350,C-12649,Greskvane Partners,2025-10-02,2026-10-01,Services Team,Ended
+351,C-12651,Greskvane Partners,2026-10-02,2029-10-01,Services Team,Not Due Yet
+352,C-12658,Hesklund Advisory,2023-11-10,2025-11-09,Services Team,Ended
+353,C-12666,Hesklund Advisory,2025-11-10,2027-11-09,Services Team,Not Due Yet
+354,C-12671,Ostrelwick Partners,2023-05-21,2025-05-20,Services Team,Ended
+355,C-12681,Ostrelwick Partners,2025-05-21,2027-05-20,Services Team,Renewal Agreed
+356,C-12690,Emvarmoor Consulting,2023-08-25,2025-08-24,Services Team,Ended
+357,C-12697,Emvarmoor Consulting,2025-08-25,2027-08-24,Services Team,Not Due Yet
+358,C-12703,Ostrelley Consulting,2022-03-08,2025-03-07,Services Team,Ended
+359,C-12711,Ostrelley Consulting,2025-03-08,2028-03-07,Services Team,Not Due Yet
+360,C-12719,Fenvargate Engineering,2023-10-30,2024-10-27,Services Team,Ended
+361,C-12725,Fenvargate Engineering,2024-10-28,2026-10-27,Services Team,Ended
+362,C-12730,Fenvargate Engineering,2026-10-28,2029-10-27,Services Team,Not Due Yet
+363,C-12736,Thorrenwick Engineering,2023-06-17,2025-06-16,Services Team,Ended
+364,C-12745,Thorrenwick Engineering,2025-06-17,2027-06-16,Services Team,Renewal Agreed
+365,C-12750,Greskgate Partners,2023-11-22,2025-11-21,Services Team,Ended
+366,C-12758,Greskgate Partners,2025-11-22,2027-11-21,Services Team,Not Due Yet
+367,C-12765,Farrelmere Engineering,2023-08-09,2025-08-08,Services Team,Ended
+368,C-12774,Farrelmere Engineering,2025-08-09,2027-08-08,Services Team,Not Due Yet
+369,C-12780,Selwenmere Advisory,2023-05-05,2025-05-04,Services Team,Ended
+370,C-12786,Selwenmere Advisory,2025-05-05,2027-05-04,Services Team,Renewal Agreed
+371,C-12793,Zellenvane Consulting,2023-10-01,2024-09-30,Services Team,Ended
+372,C-12803,Zellenvane Consulting,2024-10-01,2026-09-30,Services Team,Ended
+373,C-12807,Zellenvane Consulting,2026-10-01,2028-09-30,Services Team,Not Due Yet
+374,C-12811,Emvarvane Partners,2022-08-01,2025-07-31,Services Team,Ended
+375,C-12824,Emvarvane Partners,2025-08-01,2028-07-31,Services Team,Not Due Yet
+376,C-12828,Prennhaven Transport,2022-08-20,2024-08-19,Supply Chain Team,Ended
+377,C-12836,Prennhaven Transport,2024-08-20,2027-08-19,Supply Chain Team,Not Due Yet
+378,C-12839,Corvinwick Warehousing,2022-06-04,2024-06-03,Supply Chain Team,Ended
+379,C-12848,Corvinwick Warehousing,2024-06-04,2026-06-03,Supply Chain Team,Ended
+380,C-12857,Corvinwick Warehousing,2026-06-04,2028-06-03,Supply Chain Team,Not Due Yet
+381,C-12860,Yarrelstead Logistics,2022-07-10,2024-07-09,Supply Chain Team,Ended
+382,C-12869,Yarrelstead Logistics,2024-07-10,2026-07-09,Supply Chain Team,Ended
+383,C-12876,Elvanfell Logistics,2023-05-02,2025-05-01,Supply Chain Team,Ended
+384,C-12884,Elvanfell Logistics,2025-05-02,2028-05-01,Supply Chain Team,Not Due Yet
+385,C-12888,Zellenlund Transport,2023-03-22,2025-03-21,Supply Chain Team,Ended
+386,C-12895,Zellenlund Transport,2025-03-22,2026-03-21,Supply Chain Team,Ended
+387,C-12902,Zellenlund Transport,2026-03-22,2027-03-21,Supply Chain Team,In Negotiation
+388,C-12910,Emvarhaven Logistics,2023-02-05,2024-02-04,Supply Chain Team,Ended
+389,C-12918,Emvarhaven Logistics,2024-02-05,2027-02-04,Supply Chain Team,No Decision Yet
+390,C-12925,Strelkgate Logistics,2023-12-10,2024-12-09,Supply Chain Team,Ended
+391,C-12934,Strelkgate Logistics,2024-12-10,2026-12-09,Supply Chain Team,Ended
+392,C-12943,Strelkgate Logistics,2026-12-10,2029-12-09,Supply Chain Team,Not Due Yet
+393,C-12945,Orlenfell Logistics,2023-07-19,2026-07-18,Supply Chain Team,Ended
+394,C-12952,Orlenfell Logistics,2026-07-19,2028-07-18,Supply Chain Team,Not Due Yet
+395,C-12959,Pellinwick Warehousing,2022-07-09,2025-07-08,Supply Chain Team,Ended
+396,C-12971,Pellinwick Warehousing,2025-07-09,2026-07-08,Supply Chain Team,Ended
+397,C-12974,Pellinwick Warehousing,2026-07-09,2028-07-08,Supply Chain Team,Not Due Yet
+398,C-12983,Elvanmere Logistics,2023-09-26,2024-09-25,Supply Chain Team,Ended
+399,C-12987,Elvanmere Logistics,2024-09-26,2025-09-25,Supply Chain Team,Ended
+400,C-12994,Elvanmere Logistics,2025-09-26,2028-09-25,Supply Chain Team,Not Due Yet
+401,C-13006,Dreskbrook Warehousing,2023-09-27,2026-09-26,Supply Chain Team,Ended
+402,C-13011,Dreskbrook Warehousing,2026-09-27,2028-09-26,Supply Chain Team,Not Due Yet
+403,C-13017,Dorrincroft Logistics,2022-11-23,2024-11-22,Supply Chain Team,Ended
+404,C-13027,Dorrincroft Logistics,2024-11-23,2027-11-22,Supply Chain Team,Not Due Yet
+405,C-13030,Ruskmoor Freight,2023-02-09,2025-02-08,Supply Chain Team,Ended
+406,C-13037,Ruskmoor Freight,2025-02-09,2027-02-08,Supply Chain Team,Renewal Agreed
+407,C-13042,Quorrenley Freight,2023-05-29,2026-05-27,Supply Chain Team,Ended
+408,C-13050,Quorrenley Freight,2026-05-28,2028-05-27,Supply Chain Team,Not Due Yet
+409,C-13056,Morrinfell Logistics,2023-07-25,2025-07-24,Supply Chain Team,Ended
+410,C-13063,Morrinfell Logistics,2025-07-25,2027-07-24,Supply Chain Team,Not Due Yet
+411,C-13073,Pellinlund Freight,2023-03-10,2025-03-09,Supply Chain Team,Ended
+412,C-13081,Pellinlund Freight,2025-03-10,2026-03-09,Supply Chain Team,Ended
+413,C-13089,Pellinlund Freight,2026-03-10,2029-03-09,Supply Chain Team,Not Due Yet
+414,C-13091,Strelkdale Freight,2023-09-27,2024-09-26,Supply Chain Team,Ended
+415,C-13099,Strelkdale Freight,2024-09-27,2026-09-26,Supply Chain Team,Ended
+416,C-13110,Strelkdale Freight,2026-09-27,2028-09-26,Supply Chain Team,Not Due Yet
+417,C-13117,Kestrincroft Freight,2023-05-22,2025-05-21,Supply Chain Team,Ended
+418,C-13122,Kestrincroft Freight,2025-05-22,2027-05-21,Supply Chain Team,In Negotiation
+419,C-13131,Yarrelholt Freight,2023-12-05,2025-12-04,Supply Chain Team,Ended
+420,C-13136,Yarrelholt Freight,2025-12-05,2028-12-04,Supply Chain Team,Not Due Yet
+421,C-13144,Thorrenbrook Transport,2023-06-14,2025-06-13,Supply Chain Team,Ended
+422,C-13153,Thorrenbrook Transport,2025-06-14,2028-06-13,Supply Chain Team,Not Due Yet
+423,C-13155,Vestrinhaven Warehousing,2023-03-12,2026-03-11,Supply Chain Team,Ended
+424,C-13161,Vestrinhaven Warehousing,2026-03-12,2028-03-11,Supply Chain Team,Not Due Yet
+425,C-13169,Ruskgate Warehousing,2022-10-22,2024-10-21,Supply Chain Team,Ended
+426,C-13176,Ruskgate Warehousing,2024-10-22,2026-10-21,Supply Chain Team,Ended
+427,C-13186,Ruskgate Warehousing,2026-10-22,2029-10-21,Supply Chain Team,Not Due Yet
+428,C-13194,Fenvarbrook Transport,2023-08-17,2025-08-16,Supply Chain Team,Ended
+429,C-13198,Fenvarbrook Transport,2025-08-17,2028-08-16,Supply Chain Team,Not Due Yet
+430,C-13208,Quorrenbrook Warehousing,2023-06-11,2026-06-10,Supply Chain Team,Ended
+431,C-13213,Quorrenbrook Warehousing,2026-06-11,2029-06-10,Supply Chain Team,Not Due Yet
+432,C-13220,Yarrelley Warehousing,2023-04-08,2025-04-07,Supply Chain Team,Ended
+433,C-13229,Yarrelley Warehousing,2025-04-08,2027-04-07,Supply Chain Team,In Negotiation
+434,C-13236,Ruskvane Logistics,2022-05-26,2024-05-25,Supply Chain Team,Ended
+435,C-13243,Ruskvane Logistics,2024-05-26,2026-05-25,Supply Chain Team,Ended
+436,C-13249,Ruskvane Logistics,2026-05-26,2029-05-25,Supply Chain Team,Not Due Yet
+437,C-13257,Corvinholt Warehousing,2022-08-06,2024-08-05,Supply Chain Team,Ended
+438,C-13263,Corvinholt Warehousing,2024-08-06,2025-08-05,Supply Chain Team,Ended
+439,C-13269,Corvinholt Warehousing,2025-08-06,2026-08-05,Supply Chain Team,Ended
+440,C-13278,Corvinholt Warehousing,2026-08-06,2028-08-05,Supply Chain Team,Not Due Yet
+441,C-13284,Corvinmere Logistics,2023-07-10,2024-07-09,Supply Chain Team,Ended
+442,C-13288,Corvinmere Logistics,2024-07-10,2025-07-09,Supply Chain Team,Ended
+443,C-13299,Corvinmere Logistics,2025-07-10,2027-07-09,Supply Chain Team,Not Due Yet
+444,C-13303,Caldorcroft Logistics,2022-03-27,2025-03-26,Supply Chain Team,Ended
+445,C-13312,Caldorcroft Logistics,2025-03-27,2027-03-26,Supply Chain Team,Renewal Agreed
+446,C-13320,Kelmcroft Freight,2023-11-12,2026-11-11,Supply Chain Team,Ended
+447,C-13323,Kelmcroft Freight,2026-11-12,2028-11-11,Supply Chain Team,Not Due Yet
+448,C-13330,Elvangate Logistics,2023-06-08,2024-06-07,Supply Chain Team,Ended
+449,C-13342,Elvangate Logistics,2024-06-08,2027-06-07,Supply Chain Team,In Negotiation
+450,C-13347,Thorrenmere Warehousing,2022-07-14,2024-07-13,Supply Chain Team,Ended
+451,C-13353,Thorrenmere Warehousing,2024-07-14,2026-07-13,Supply Chain Team,Ended
+452,C-13361,Thorrenmere Warehousing,2026-07-14,2027-07-13,Supply Chain Team,Not Due Yet
+453,C-13365,Pellinmoor Freight,2022-11-22,2025-11-21,Supply Chain Team,Ended
+454,C-13372,Pellinmoor Freight,2025-11-22,2027-11-21,Supply Chain Team,Not Due Yet
+455,C-13381,Elvanbrook Freight,2023-02-28,2024-02-27,Supply Chain Team,Ended
+456,C-13391,Elvanbrook Freight,2024-02-28,2025-02-27,Supply Chain Team,Ended
+457,C-13393,Elvanbrook Freight,2025-02-28,2028-02-27,Supply Chain Team,Not Due Yet
+458,C-13399,Ostrelmere Transport,2022-03-11,2024-03-10,Supply Chain Team,Ended
+459,C-13408,Ostrelmere Transport,2024-03-11,2026-03-10,Supply Chain Team,Ended
+460,C-13418,Ostrelmere Transport,2026-03-11,2027-03-10,Supply Chain Team,Renewal Agreed
+461,C-13423,Elvanley Logistics,2022-08-14,2024-08-13,Supply Chain Team,Ended
+462,C-13433,Elvanley Logistics,2024-08-14,2025-08-13,Supply Chain Team,Ended
+463,C-13437,Elvanley Logistics,2025-08-14,2028-08-13,Supply Chain Team,Not Due Yet
+464,C-13447,Corvinley Warehousing,2023-09-11,2024-09-10,Supply Chain Team,Ended
+465,C-13449,Corvinley Warehousing,2024-09-11,2027-09-10,Supply Chain Team,Not Due Yet
+466,C-13457,Lathendale Transport,2023-03-13,2026-03-12,Supply Chain Team,Ended
+467,C-13463,Lathendale Transport,2026-03-13,2028-03-12,Supply Chain Team,Not Due Yet
+468,C-13474,Jorrengate Freight,2022-06-30,2024-06-27,Supply Chain Team,Ended
+469,C-13477,Jorrengate Freight,2024-06-28,2026-06-27,Supply Chain Team,Ended
+470,C-13488,Jorrengate Freight,2026-06-28,2027-06-27,Supply Chain Team,Not Due Yet
+471,C-13491,Yarrelcroft Transport,2022-09-10,2024-09-09,Supply Chain Team,Ended
+472,C-13498,Yarrelcroft Transport,2024-09-10,2026-09-09,Supply Chain Team,Ended
+473,C-13510,Yarrelcroft Transport,2026-09-10,2028-09-09,Supply Chain Team,Not Due Yet
+474,C-13517,Dorrinwick Logistics,2023-06-18,2025-06-17,Supply Chain Team,Ended
+475,C-13521,Dorrinwick Logistics,2025-06-18,2027-06-17,Supply Chain Team,Renewal Agreed
+476,C-13531,Braskvane Logistics,2023-01-02,2025-01-01,Supply Chain Team,Ended
+477,C-13537,Braskvane Logistics,2025-01-02,2028-01-01,Supply Chain Team,Not Due Yet
+478,C-13544,Emvarmere Freight,2023-05-12,2026-05-11,Supply Chain Team,Ended
+479,C-13548,Emvarmere Freight,2026-05-12,2028-05-11,Supply Chain Team,Not Due Yet
+480,C-13557,Zellenmere Warehousing,2022-02-09,2025-02-08,Supply Chain Team,Ended
+481,C-13560,Zellenmere Warehousing,2025-02-09,2026-02-08,Supply Chain Team,Ended
+482,C-13571,Zellenmere Warehousing,2026-02-09,2027-02-08,Supply Chain Team,No Decision Yet
+483,C-13574,Caldorgate Warehousing,2023-06-29,2025-06-27,Supply Chain Team,Ended
+484,C-13586,Caldorgate Warehousing,2025-06-28,2026-06-27,Supply Chain Team,Ended
+485,C-13591,Caldorgate Warehousing,2026-06-28,2028-06-27,Supply Chain Team,Not Due Yet
+486,C-13600,Kestrinwick Freight,2023-12-18,2025-12-17,Supply Chain Team,Ended
+487,C-13605,Kestrinwick Freight,2025-12-18,2026-12-17,Supply Chain Team,Ended
+488,C-13614,Kestrinwick Freight,2026-12-18,2028-12-17,Supply Chain Team,Not Due Yet
+489,C-13622,Tarrinfell Warehousing,2023-02-26,2024-02-25,Supply Chain Team,Ended
+490,C-13626,Tarrinfell Warehousing,2024-02-26,2025-02-25,Supply Chain Team,Ended
+491,C-13636,Tarrinfell Warehousing,2025-02-26,2028-02-25,Supply Chain Team,Not Due Yet
+492,C-13642,Strelkvane Warehousing,2023-03-12,2025-03-11,Supply Chain Team,Ended
+493,C-13648,Strelkvane Warehousing,2025-03-12,2027-03-11,Supply Chain Team,No Decision Yet
+494,C-13653,Yarrelwick Transport,2022-07-23,2025-07-22,Supply Chain Team,Ended
+495,C-13659,Yarrelwick Transport,2025-07-23,2028-07-22,Supply Chain Team,Not Due Yet
+496,C-13666,Merrowvane Digital,2023-10-21,2026-10-20,Services Team,Ended
+497,C-13673,Ruskdale Agency,2023-05-27,2025-05-26,Services Team,Ended
+498,C-13682,Ruskdale Agency,2025-05-27,2027-05-26,Services Team,No Decision Yet
+499,C-13686,Farrelwick Digital,2023-08-27,2026-08-26,Services Team,Ended
+500,C-13697,Farrelwick Digital,2026-08-27,2027-08-26,Services Team,Not Due Yet
+501,C-13702,Ostrelmoor Digital,2022-12-05,2024-12-04,Services Team,Ended
+502,C-13711,Ostrelmoor Digital,2024-12-05,2027-12-04,Services Team,Not Due Yet
+503,C-13717,Istergate Digital,2022-03-10,2024-03-09,Services Team,Ended
+504,C-13726,Istergate Digital,2024-03-10,2025-03-09,Services Team,Ended
+505,C-13734,Istergate Digital,2025-03-10,2026-03-09,Services Team,Ended
+506,C-13737,Istergate Digital,2026-03-10,2028-03-09,Services Team,Not Due Yet
+507,C-13748,Quorrenhaven Agency,2022-09-05,2024-09-04,Services Team,Ended
+508,C-13751,Quorrenhaven Agency,2024-09-05,2026-09-04,Services Team,Ended
+509,C-13761,Quorrenhaven Agency,2026-09-05,2029-09-04,Services Team,Not Due Yet
+510,C-13766,Dreskhaven Media,2022-11-02,2024-11-01,Services Team,Ended
+511,C-13775,Dreskhaven Media,2024-11-02,2025-11-01,Services Team,Ended
+512,C-13778,Dreskhaven Media,2025-11-02,2027-11-01,Services Team,Not Due Yet
+513,C-13790,Ruskstead Digital,2023-10-12,2026-10-11,Services Team,Ended
+514,C-13792,Ruskstead Digital,2026-10-12,2028-10-11,Services Team,Not Due Yet
+515,C-13804,Nevikmere Agency,2022-09-19,2025-09-18,Services Team,Ended
+516,C-13805,Nevikmere Agency,2025-09-19,2027-09-18,Services Team,Not Due Yet
+517,C-13814,Thorrencroft Media,2022-08-16,2025-08-15,Services Team,Ended
+518,C-13822,Thorrencroft Media,2025-08-16,2027-08-15,Services Team,Not Due Yet
+519,C-13827,Wexenvane Media,2022-10-15,2025-10-14,Services Team,Ended
+520,C-13836,Wexenvane Media,2025-10-15,2026-10-14,Services Team,Ended
+521,C-13845,Wexenvane Media,2026-10-15,2029-10-14,Services Team,Not Due Yet
+522,C-13849,Greskmoor Digital,2023-02-12,2025-02-11,Services Team,Ended
+523,C-13855,Greskmoor Digital,2025-02-12,2026-02-11,Services Team,Ended
+524,C-13863,Greskmoor Digital,2026-02-12,2027-02-11,Services Team,In Negotiation
+525,C-13870,Lathenbrook Media,2023-02-18,2025-02-17,Services Team,Ended
+526,C-13878,Lathenbrook Media,2025-02-18,2026-02-17,Services Team,Ended
+527,C-13883,Lathenbrook Media,2026-02-18,2028-02-17,Services Team,Not Due Yet
+528,C-13895,Corvinhaven Digital,2023-06-20,2024-06-19,Services Team,Ended
+529,C-13900,Corvinhaven Digital,2024-06-20,2025-06-19,Services Team,Ended
+530,C-13905,Corvinhaven Digital,2025-06-20,2027-06-19,Services Team,In Negotiation
+531,C-13911,Tarrinmoor Media,2022-11-28,2024-11-27,Services Team,Ended
+532,C-13923,Tarrinmoor Media,2024-11-28,2027-11-27,Services Team,Not Due Yet
+533,C-13928,Caldorholt Media,2022-08-26,2024-08-25,Services Team,Ended
+534,C-13937,Caldorholt Media,2024-08-26,2025-08-25,Services Team,Ended
+535,C-13943,Caldorholt Media,2025-08-26,2028-08-25,Services Team,Not Due Yet
+536,C-13950,Greskmere Media,2023-03-24,2025-03-23,Services Team,Ended
+537,C-13958,Greskmere Media,2025-03-24,2026-03-23,Services Team,Ended
+538,C-13962,Greskmere Media,2026-03-24,2027-03-23,Services Team,No Decision Yet
+539,C-13971,Selwenfell Media,2023-04-21,2024-04-20,Services Team,Ended
+540,C-13978,Selwenfell Media,2024-04-21,2026-04-20,Services Team,Ended
+541,C-13986,Selwenfell Media,2026-04-21,2027-04-20,Services Team,No Decision Yet
+542,C-13990,Brennbrook Agency,2022-06-16,2024-06-15,Services Team,Ended
+543,C-13998,Brennbrook Agency,2024-06-16,2027-06-15,Services Team,No Decision Yet
+544,C-14005,Morrinlund Media,2023-07-18,2025-07-17,Services Team,Ended
+545,C-14008,Morrinlund Media,2025-07-18,2028-07-17,Services Team,Not Due Yet
+546,C-14019,Ostrelvane Media,2023-06-05,2024-06-04,Services Team,Ended
+547,C-14027,Ostrelvane Media,2024-06-05,2026-06-04,Services Team,Ended
+548,C-14031,Ostrelvane Media,2026-06-05,2028-06-04,Services Team,Not Due Yet
+549,C-14037,Varrowwick Creative,2023-07-12,2025-07-11,Services Team,Ended
+550,C-14047,Varrowwick Creative,2025-07-12,2026-07-11,Services Team,Ended
+551,C-14050,Varrowwick Creative,2026-07-12,2029-07-11,Services Team,Not Due Yet
+552,C-14063,Merrowstead Media,2023-07-12,2026-07-11,Services Team,Ended
+553,C-14064,Merrowstead Media,2026-07-12,2029-07-11,Services Team,Not Due Yet
+554,C-14076,Farrelmoor Agency,2022-05-09,2024-05-08,Services Team,Ended
+555,C-14083,Farrelmoor Agency,2024-05-09,2026-05-08,Services Team,Ended
+556,C-14089,Farrelmoor Agency,2026-05-09,2029-05-08,Services Team,Not Due Yet
+557,C-14097,Kestrinstead Creative,2022-07-03,2024-07-02,Services Team,Ended
+558,C-14101,Kestrinstead Creative,2024-07-03,2026-07-02,Services Team,Ended
+559,C-14109,Kestrinstead Creative,2026-07-03,2028-07-02,Services Team,Not Due Yet
+560,C-14119,Dorrinlund Digital,2022-05-08,2025-05-07,Services Team,Ended
+561,C-14120,Dorrinlund Digital,2025-05-08,2028-05-07,Services Team,Not Due Yet
+562,C-14130,Selwengate Media,2023-05-29,2025-05-27,Services Team,Ended
+563,C-14138,Selwengate Media,2025-05-28,2026-05-27,Services Team,Ended
+564,C-14141,Selwengate Media,2026-05-28,2028-05-27,Services Team,Not Due Yet
+565,C-14152,Kelmlund Digital,2023-02-26,2025-02-25,Services Team,Ended
+566,C-14157,Kelmlund Digital,2025-02-26,2028-02-25,Services Team,Not Due Yet
+567,C-14167,Jorrenholt Agency,2023-01-07,2024-01-06,Services Team,Ended
+568,C-14173,Jorrenholt Agency,2024-01-07,2025-01-06,Services Team,Ended
+569,C-14182,Jorrenholt Agency,2025-01-07,2026-01-06,Services Team,Ended
+570,C-14186,Jorrenholt Agency,2026-01-07,2029-01-06,Services Team,Not Due Yet
+571,C-14195,Thorrengate Digital,2023-08-30,2024-08-27,Services Team,Ended
+572,C-14201,Thorrengate Digital,2024-08-28,2025-08-27,Services Team,Ended
+573,C-14209,Thorrengate Digital,2025-08-28,2026-08-27,Services Team,Ended
+574,C-14215,Thorrengate Digital,2026-08-28,2028-08-27,Services Team,Not Due Yet
+575,C-14224,Istermere Creative,2022-04-07,2025-04-06,Services Team,Ended
+576,C-14230,Istermere Creative,2025-04-07,2028-04-06,Services Team,Not Due Yet
+577,C-14237,Brennfell Agency,2023-03-09,2025-03-08,Services Team,Ended
+578,C-14239,Brennfell Agency,2025-03-09,2027-03-08,Services Team,No Decision Yet
+579,C-14246,Jorrencroft Media,2023-04-30,2026-04-27,Services Team,Ended
+580,C-14258,Jorrencroft Media,2026-04-28,2029-04-27,Services Team,Not Due Yet
+581,C-14263,Braskfell Creative,2023-05-31,2025-05-27,Services Team,Ended
+582,C-14270,Braskfell Creative,2025-05-28,2027-05-27,Services Team,Renewal Agreed
+583,C-14279,Dorrinley Agency,2022-08-22,2024-08-21,Services Team,Ended
+584,C-14286,Dorrinley Agency,2024-08-22,2026-08-21,Services Team,Ended
+585,C-14294,Dorrinley Agency,2026-08-22,2027-08-21,Services Team,Not Due Yet
+586,C-14297,Farrelcroft Media,2022-05-18,2024-05-17,Services Team,Ended
+587,C-14304,Farrelcroft Media,2024-05-18,2027-05-17,Services Team,In Negotiation
+588,C-14315,Selwenley Learning,2023-02-25,2024-02-24,Services Team,Ended
+589,C-14322,Selwenley Learning,2024-02-25,2026-02-24,Services Team,Ended
+590,C-14323,Selwenley Learning,2026-02-25,2028-02-24,Services Team,Not Due Yet
+591,C-14333,Yarrelvane Staffing,2023-12-28,2024-12-27,Services Team,Ended
+592,C-14341,Yarrelvane Staffing,2024-12-28,2027-12-27,Services Team,Not Due Yet
+593,C-14344,Thorrenhaven Workforce,2023-11-04,2026-11-03,Services Team,Ended
+594,C-14356,Thorrenhaven Workforce,2026-11-04,2029-11-03,Services Team,Not Due Yet
+595,C-14359,Elvanwick Learning,2022-09-04,2024-09-03,Services Team,Ended
+596,C-14366,Elvanwick Learning,2024-09-04,2025-09-03,Services Team,Ended
+597,C-14373,Elvanwick Learning,2025-09-04,2028-09-03,Services Team,Not Due Yet
+598,C-14381,Pellinhaven Talent,2022-03-24,2025-03-23,Services Team,Ended
+599,C-14388,Pellinhaven Talent,2025-03-24,2026-03-23,Services Team,Ended
+600,C-14396,Pellinhaven Talent,2026-03-24,2029-03-23,Services Team,Not Due Yet
+601,C-14401,Zellenley Talent,2022-11-02,2024-11-01,Services Team,Ended
+602,C-14407,Zellenley Talent,2024-11-02,2026-11-01,Services Team,Ended
+603,C-14418,Zellenley Talent,2026-11-02,2029-11-01,Services Team,Not Due Yet
+604,C-14426,Farrelgate Learning,2022-04-29,2024-04-27,Services Team,Ended
+605,C-14428,Farrelgate Learning,2024-04-28,2026-04-27,Services Team,Ended
+606,C-14441,Farrelgate Learning,2026-04-28,2029-04-27,Services Team,Not Due Yet
+607,C-14445,Isterfell Workforce,2022-05-31,2024-05-27,Services Team,Ended
+608,C-14450,Isterfell Workforce,2024-05-28,2027-05-27,Services Team,In Negotiation
+609,C-14460,Tarringate Learning,2023-03-19,2025-03-18,Services Team,Ended
+610,C-14464,Tarringate Learning,2025-03-19,2028-03-18,Services Team,Not Due Yet
+611,C-14471,Heskgate Staffing,2023-04-02,2024-04-01,Services Team,Ended
+612,C-14478,Heskgate Staffing,2024-04-02,2026-04-01,Services Team,Ended
+613,C-14485,Heskgate Staffing,2026-04-02,2029-04-01,Services Team,Not Due Yet
+614,C-14493,Orlenmere Workforce,2022-07-19,2025-07-18,Services Team,Ended
+615,C-14504,Orlenmere Workforce,2025-07-19,2027-07-18,Services Team,Not Due Yet
+616,C-14507,Morrinholt Talent,2022-04-13,2024-04-12,Services Team,Ended
+617,C-14514,Morrinholt Talent,2024-04-13,2025-04-12,Services Team,Ended
+618,C-14522,Morrinholt Talent,2025-04-13,2028-04-12,Services Team,Not Due Yet
+619,C-14528,Greskcroft Staffing,2022-10-08,2025-10-07,Services Team,Ended
+620,C-14535,Greskcroft Staffing,2025-10-08,2026-10-07,Services Team,Ended
+621,C-14543,Greskcroft Staffing,2026-10-08,2029-10-07,Services Team,Not Due Yet
+622,C-14551,Merrowdale Talent,2023-02-03,2024-02-02,Services Team,Ended
+623,C-14559,Merrowdale Talent,2024-02-03,2025-02-02,Services Team,Ended
+624,C-14562,Merrowdale Talent,2025-02-03,2027-02-02,Services Team,In Negotiation
+625,C-14568,Ruskholt Learning,2022-09-01,2025-08-31,Services Team,Ended
+626,C-14579,Ruskholt Learning,2025-09-01,2026-08-31,Services Team,Ended
+627,C-14585,Ruskholt Learning,2026-09-01,2028-08-31,Services Team,Not Due Yet
+628,C-14590,Lathencroft Learning,2023-09-21,2025-09-20,Services Team,Ended
+629,C-14597,Lathencroft Learning,2025-09-21,2027-09-20,Services Team,Not Due Yet
+630,C-14604,Ruskwick Staffing,2022-08-19,2024-08-18,Services Team,Ended
+631,C-14613,Ruskwick Staffing,2024-08-19,2026-08-18,Services Team,Ended
+632,C-14620,Ruskwick Staffing,2026-08-19,2029-08-18,Services Team,Not Due Yet
+633,C-14625,Garrowstead Workforce,2022-07-15,2024-07-14,Services Team,Ended
+634,C-14636,Garrowstead Workforce,2024-07-15,2027-07-14,Services Team,Not Due Yet
+635,C-14639,Dreskvane Staffing,2022-07-20,2024-07-19,Services Team,Ended
+636,C-14649,Dreskvane Staffing,2024-07-20,2025-07-19,Services Team,Ended
+637,C-14656,Dreskvane Staffing,2025-07-20,2026-07-19,Services Team,Ended
+638,C-14661,Dreskvane Staffing,2026-07-20,2028-07-19,Services Team,Not Due Yet
+639,C-14671,Heskcroft Learning,2023-06-08,2025-06-07,Services Team,Ended
+640,C-14673,Heskcroft Learning,2025-06-08,2026-06-07,Services Team,Ended
+641,C-14686,Heskcroft Learning,2026-06-08,2027-06-07,Services Team,In Negotiation
+642,C-14692,Kelmvane Talent,2022-10-13,2024-10-12,Services Team,Ended
+643,C-14697,Kelmvane Talent,2024-10-13,2025-10-12,Services Team,Ended
+644,C-14701,Kelmvane Talent,2025-10-13,2028-10-12,Services Team,Not Due Yet
+645,C-14709,Quorrenvane Workforce,2023-09-06,2026-09-05,Services Team,Ended
+646,C-14719,Quorrenvane Workforce,2026-09-06,2029-09-05,Services Team,Not Due Yet
+647,C-14724,Isterhaven Workforce,2022-06-25,2024-06-24,Services Team,Ended
+648,C-14734,Isterhaven Workforce,2024-06-25,2027-06-24,Services Team,No Decision Yet
+649,C-14737,Brennhaven Talent,2023-02-26,2026-02-25,Services Team,Ended
+650,C-14744,Brennhaven Talent,2026-02-26,2028-02-25,Services Team,Not Due Yet
+651,C-14756,Jorrenlund Talent,2023-01-19,2025-01-18,Services Team,Ended
+652,C-14763,Jorrenlund Talent,2025-01-19,2028-01-18,Services Team,Not Due Yet
+653,C-14770,Quorrendale Talent,2023-12-04,2025-12-03,Services Team,Ended
+654,C-14777,Quorrendale Talent,2025-12-04,2026-12-03,Services Team,Ended
+655,C-14781,Quorrendale Talent,2026-12-04,2027-12-03,Services Team,Not Due Yet
+656,C-14787,Varrowlund Staffing,2022-10-30,2025-10-27,Services Team,Ended
+657,C-14798,Varrowlund Staffing,2025-10-28,2027-10-27,Services Team,Not Due Yet
+658,C-14803,Kestrinmere Staffing,2023-11-11,2025-11-10,Services Team,Ended
+659,C-14808,Kestrinmere Staffing,2025-11-11,2028-11-10,Services Team,Not Due Yet
+660,C-14818,Ulvercroft Learning,2022-09-02,2024-09-01,Services Team,Ended
+661,C-14820,Ulvercroft Learning,2024-09-02,2026-09-01,Services Team,Ended
+662,C-14828,Ulvercroft Learning,2026-09-02,2028-09-01,Services Team,Not Due Yet
+663,C-14840,Dreskholt Learning,2023-05-02,2024-05-01,Services Team,Ended
+664,C-14846,Dreskholt Learning,2024-05-02,2026-05-01,Services Team,Ended
+665,C-14849,Dreskholt Learning,2026-05-02,2028-05-01,Services Team,Not Due Yet
+666,C-14858,Ruskfell Workforce,2023-10-06,2026-10-05,Services Team,Ended
+667,C-14865,Ruskfell Workforce,2026-10-06,2028-10-05,Services Team,Not Due Yet
+668,C-14869,Hollvarlund Workforce,2023-04-03,2025-04-02,Services Team,Ended
+669,C-14882,Hollvarlund Workforce,2025-04-03,2027-04-02,Services Team,No Decision Yet
+670,C-14883,Orlenhaven Staffing,2023-09-23,2026-09-22,Services Team,Ended
+671,C-14891,Elvanmoor Workforce,2022-09-21,2024-09-20,Services Team,Ended
+672,C-14902,Elvanmoor Workforce,2024-09-21,2026-09-20,Services Team,Ended
+673,C-14907,Elvanmoor Workforce,2026-09-21,2028-09-20,Services Team,Not Due Yet
+674,C-14914,Strelkbrook Talent,2022-12-20,2024-12-19,Services Team,Ended
+675,C-14920,Strelkbrook Talent,2024-12-20,2026-12-19,Services Team,Ended
+676,C-14926,Strelkbrook Talent,2026-12-20,2028-12-19,Services Team,Not Due Yet
+677,C-14932,Farrellund Talent,2022-10-06,2025-10-05,Services Team,Ended
+678,C-14945,Farrellund Talent,2025-10-06,2028-10-05,Services Team,Not Due Yet
+679,C-14952,Orlencroft Safety,2023-06-03,2024-06-02,Supply Chain Team,Ended
+680,C-14957,Orlencroft Safety,2024-06-03,2026-06-02,Supply Chain Team,Ended
+681,C-14966,Orlencroft Safety,2026-06-03,2029-06-02,Supply Chain Team,Not Due Yet
+682,C-14971,Yarreldale Supply,2022-05-27,2024-05-26,Supply Chain Team,Ended
+683,C-14980,Yarreldale Supply,2024-05-27,2026-05-26,Supply Chain Team,Ended
+684,C-14982,Yarreldale Supply,2026-05-27,2028-05-26,Supply Chain Team,Not Due Yet
+685,C-14992,Prennmoor Industrial,2023-10-06,2025-10-05,Supply Chain Team,Ended
+686,C-14998,Prennmoor Industrial,2025-10-06,2026-10-05,Supply Chain Team,Ended
+687,C-15003,Prennmoor Industrial,2026-10-06,2029-10-05,Supply Chain Team,Not Due Yet
+688,C-15009,Farrelstead Packaging,2023-02-25,2025-02-24,Supply Chain Team,Ended
+689,C-15020,Farrelstead Packaging,2025-02-25,2028-02-24,Supply Chain Team,Not Due Yet
+690,C-15025,Elvanlund Safety,2023-09-20,2026-09-19,Supply Chain Team,Ended
+691,C-15030,Elvanlund Safety,2026-09-20,2028-09-19,Supply Chain Team,Not Due Yet
+692,C-15041,Kestringate Industrial,2022-11-03,2024-11-02,Supply Chain Team,Ended
+693,C-15048,Kestringate Industrial,2024-11-03,2027-11-02,Supply Chain Team,Not Due Yet
+694,C-15054,Corvinfell Supply,2023-06-06,2025-06-05,Supply Chain Team,Ended
+695,C-15062,Corvinfell Supply,2025-06-06,2026-06-05,Supply Chain Team,Ended
+696,C-15069,Corvinfell Supply,2026-06-06,2027-06-05,Supply Chain Team,No Decision Yet
+697,C-15073,Greskley Industrial,2023-02-27,2026-02-26,Supply Chain Team,Ended
+698,C-15084,Greskley Industrial,2026-02-27,2028-02-26,Supply Chain Team,Not Due Yet
+699,C-15090,Emvarlund Supply,2023-12-06,2025-12-05,Supply Chain Team,Ended
+700,C-15095,Morrinley Supply,2023-06-24,2025-06-23,Supply Chain Team,Ended
+701,C-15100,Morrinley Supply,2025-06-24,2026-06-23,Supply Chain Team,Ended
+702,C-15111,Morrinley Supply,2026-06-24,2027-06-23,Supply Chain Team,No Decision Yet
+703,C-15118,Rowenhaven Supply,2022-06-10,2025-06-09,Supply Chain Team,Ended
+704,C-15125,Rowenhaven Supply,2025-06-10,2027-06-09,Supply Chain Team,Renewal Agreed
+705,C-15128,Brenngate North Packaging,2023-10-06,2024-10-05,Supply Chain Team,Ended
+706,C-15140,Brenngate North Packaging,2024-10-06,2026-10-05,Supply Chain Team,Ended
+707,C-15142,Brenngate North Packaging,2026-10-06,2029-10-05,Supply Chain Team,Not Due Yet
+708,C-15152,Greskbrook North Supply,2023-04-15,2024-04-14,Supply Chain Team,Ended
+709,C-15161,Greskbrook North Supply,2024-04-15,2026-04-14,Supply Chain Team,Ended
+710,C-15169,Rowenmere North Safety,2023-08-16,2025-08-15,Supply Chain Team,Ended
+711,C-15170,Rowenmere North Safety,2025-08-16,2028-08-15,Supply Chain Team,Not Due Yet
+712,C-15183,Strelkcroft North Industrial,2022-08-18,2024-08-17,Supply Chain Team,Ended
+713,C-15185,Strelkcroft North Industrial,2024-08-18,2026-08-17,Supply Chain Team,Ended
+714,C-15195,Strelkstead North Supply,2023-04-06,2025-04-05,Supply Chain Team,Ended
+715,C-15198,Strelkstead North Supply,2025-04-06,2028-04-05,Supply Chain Team,Not Due Yet
+716,C-15208,Hollvarholt North Packaging,2023-02-11,2024-02-10,Supply Chain Team,Ended
+717,C-15218,Hollvarholt North Packaging,2024-02-11,2026-02-10,Supply Chain Team,Ended
+718,C-15219,Hollvarholt North Packaging,2026-02-11,2027-02-10,Supply Chain Team,Renewal Agreed
+719,C-15232,Tarrinholt North Supply,2023-08-09,2024-08-08,Supply Chain Team,Ended
+720,C-15233,Tarrinholt North Supply,2024-08-09,2026-08-08,Supply Chain Team,Ended
+721,C-15243,Tarrinholt North Supply,2026-08-09,2029-08-08,Supply Chain Team,Not Due Yet
+722,C-15249,Hollvardale North Supply,2023-08-03,2024-08-02,Supply Chain Team,Ended
+723,C-15259,Hollvardale North Supply,2024-08-03,2026-08-02,Supply Chain Team,Ended
+724,C-15263,Hollvardale North Supply,2026-08-03,2027-08-02,Supply Chain Team,Not Due Yet
+725,C-15269,Yarrelmoor North Supply,2023-03-08,2025-03-07,Supply Chain Team,Ended
+726,C-15280,Yarrelmoor North Supply,2025-03-08,2027-03-07,Supply Chain Team,No Decision Yet
+727,C-15283,Strelkwick North Industrial,2022-06-22,2024-06-21,Supply Chain Team,Ended
+728,C-15292,Strelkwick North Industrial,2024-06-22,2026-06-21,Supply Chain Team,Ended
+729,C-15302,Strelkwick North Industrial,2026-06-22,2028-06-21,Supply Chain Team,Not Due Yet
+730,C-15305,Nevikdale North Safety,2022-10-12,2025-10-11,Supply Chain Team,Ended
+731,C-15314,Nevikdale North Safety,2025-10-12,2027-10-11,Supply Chain Team,Not Due Yet
+732,C-15323,Varrowfell North Industrial,2023-11-17,2024-11-16,Supply Chain Team,Ended
+733,C-15330,Varrowfell North Industrial,2024-11-17,2025-11-16,Supply Chain Team,Ended
+734,C-15333,Varrowfell North Industrial,2025-11-17,2028-11-16,Supply Chain Team,Not Due Yet
+735,C-15343,Lowenstead North Safety,2023-05-28,2025-05-27,Supply Chain Team,Ended
+736,C-15348,Lowenstead North Safety,2025-05-28,2026-05-27,Supply Chain Team,Ended
+737,C-15355,Lowenstead North Safety,2026-05-28,2028-05-27,Supply Chain Team,Not Due Yet
+738,C-15361,Farrelvane North Safety,2022-10-24,2024-10-23,Supply Chain Team,Ended
+739,C-15366,Farrelvane North Safety,2024-10-24,2026-10-23,Supply Chain Team,Ended
+740,C-15376,Farrelvane North Safety,2026-10-24,2029-10-23,Supply Chain Team,Not Due Yet
+741,C-15380,Jorrenley North Packaging,2023-11-23,2026-11-22,Supply Chain Team,Ended
+742,C-15391,Jorrenley North Packaging,2026-11-23,2028-11-22,Supply Chain Team,Not Due Yet
+743,C-15400,Morrinstead North Packaging,2023-03-11,2025-03-10,Supply Chain Team,Ended
+744,C-15402,Morrinstead North Packaging,2025-03-11,2027-03-10,Supply Chain Team,No Decision Yet
+745,C-15408,Dorrinstead North Packaging,2023-01-12,2026-01-11,Supply Chain Team,Ended
+746,C-15420,Dorrinstead North Packaging,2026-01-12,2029-01-11,Supply Chain Team,Not Due Yet
+747,C-15425,Morrinwick North Supply,2023-05-23,2025-05-22,Supply Chain Team,Ended
+748,C-15429,Morrinwick North Supply,2025-05-23,2026-05-22,Supply Chain Team,Ended
+749,C-15442,Isterley North Safety,2022-08-03,2024-08-02,Supply Chain Team,Ended
+750,C-15445,Isterley North Safety,2024-08-03,2027-08-02,Supply Chain Team,Not Due Yet
+751,C-15451,Tarrincroft North Safety,2023-03-02,2025-03-01,Supply Chain Team,Ended
+752,C-15461,Tarrincroft North Safety,2025-03-02,2026-03-01,Supply Chain Team,Ended
+753,C-15466,Tarrincroft North Safety,2026-03-02,2029-03-01,Supply Chain Team,Not Due Yet
+754,C-15475,Varrowstead North Safety,2023-11-28,2025-11-27,Supply Chain Team,Ended
+755,C-15482,Varrowstead North Safety,2025-11-28,2027-11-27,Supply Chain Team,Not Due Yet
+756,C-15487,Jorrenstead North Supply,2022-04-12,2024-04-11,Supply Chain Team,Ended
+757,C-15497,Jorrenstead North Supply,2024-04-12,2026-04-11,Supply Chain Team,Ended
+758,C-15504,Jorrenstead North Supply,2026-04-12,2028-04-11,Supply Chain Team,Not Due Yet
+759,C-15506,Emvarwick North Industrial,2022-12-24,2024-12-23,Supply Chain Team,Ended
+760,C-15516,Emvarwick North Industrial,2024-12-24,2026-12-23,Supply Chain Team,Ended
+761,C-15520,Emvarwick North Industrial,2026-12-24,2028-12-23,Supply Chain Team,Not Due Yet
+762,C-15530,Ostrelstead North Industrial,2023-03-19,2025-03-18,Supply Chain Team,Ended
+763,C-15535,Ostrelstead North Industrial,2025-03-19,2027-03-18,Supply Chain Team,In Negotiation
+764,C-15541,Ruskbrook North Supply,2022-02-07,2025-02-06,Supply Chain Team,Ended
+765,C-15552,Ruskbrook North Supply,2025-02-07,2028-02-06,Supply Chain Team,Not Due Yet
+766,C-15557,Prennmere North Safety,2022-06-27,2025-06-26,Supply Chain Team,Ended
+767,C-15564,Prennmere North Safety,2025-06-27,2027-06-26,Supply Chain Team,In Negotiation
+768,C-15574,Wexenbrook North Industrial,2023-07-16,2025-07-15,Supply Chain Team,Ended
+769,C-15576,Wexenbrook North Industrial,2025-07-16,2028-07-15,Supply Chain Team,Not Due Yet
+770,C-15588,Brennley North Packaging,2023-11-23,2025-11-22,Supply Chain Team,Ended
+771,C-15592,Brennley North Packaging,2025-11-23,2027-11-22,Supply Chain Team,Not Due Yet
+772,C-15598,Ostrelholt North Insurance,2022-07-18,2024-07-17,Services Team,Ended
+773,C-15608,Ostrelholt North Insurance,2024-07-18,2026-07-17,Services Team,Ended
+774,C-15617,Ostrelholt North Insurance,2026-07-18,2028-07-17,Services Team,Not Due Yet
+775,C-15620,Kestrinley North Insurance,2023-10-04,2025-10-03,Services Team,Ended
+776,C-15629,Kestrinley North Insurance,2025-10-04,2028-10-03,Services Team,Not Due Yet
+777,C-15632,Isterwick North Financial,2022-05-10,2024-05-09,Services Team,Ended
+778,C-15645,Isterwick North Financial,2024-05-10,2026-05-09,Services Team,Ended
+779,C-15646,Isterwick North Financial,2026-05-10,2027-05-09,Services Team,No Decision Yet
+780,C-15659,Pellincroft North Insurance,2022-05-25,2024-05-24,Services Team,Ended
+781,C-15665,Pellincroft North Insurance,2024-05-25,2025-05-24,Services Team,Ended
+782,C-15668,Pellincroft North Insurance,2025-05-25,2027-05-24,Services Team,In Negotiation
+783,C-15675,Kelmholt North Payments,2023-01-29,2025-01-27,Services Team,Ended
+784,C-15684,Kelmholt North Payments,2025-01-28,2028-01-27,Services Team,Not Due Yet
+785,C-15694,Kelmstead North Payments,2023-04-03,2025-04-02,Services Team,Ended
+786,C-15697,Kelmstead North Payments,2025-04-03,2027-04-02,Services Team,In Negotiation
+787,C-15702,Vestrinley North Payments,2022-04-04,2024-04-03,Services Team,Ended
+788,C-15714,Vestrinley North Payments,2024-04-04,2027-04-03,Services Team,No Decision Yet
+789,C-15720,Prennholt North Financial,2023-03-22,2026-03-21,Services Team,Ended
+790,C-15728,Prennholt North Financial,2026-03-22,2028-03-21,Services Team,Not Due Yet
+791,C-15733,Nevikstead North Insurance,2023-05-14,2026-05-13,Services Team,Ended
+792,C-15739,Nevikstead North Insurance,2026-05-14,2027-05-13,Services Team,Renewal Agreed
+793,C-15750,Braskmoor North Payments,2022-07-21,2024-07-20,Services Team,Ended
+794,C-15757,Braskmoor North Payments,2024-07-21,2027-07-20,Services Team,Not Due Yet
+795,C-15761,Tarrinlund North Insurance,2023-09-02,2025-09-01,Services Team,Ended
+796,C-15765,Tarrinlund North Insurance,2025-09-02,2027-09-01,Services Team,Not Due Yet
+797,C-15772,Emvarcroft North Financial,2022-04-02,2024-04-01,Services Team,Ended
+798,C-15782,Emvarcroft North Financial,2024-04-02,2026-04-01,Services Team,Ended
+799,C-15792,Emvarcroft North Financial,2026-04-02,2028-04-01,Services Team,Not Due Yet
+800,C-15796,Hollvarhaven North Payments,2022-04-14,2025-04-13,Services Team,Ended
+801,C-15802,Hollvarhaven North Payments,2025-04-14,2026-04-13,Services Team,Ended
+802,C-15812,Hollvarhaven North Payments,2026-04-14,2027-04-13,Services Team,In Negotiation
+803,C-15819,Thorrenholt North Payments,2023-11-09,2026-11-08,Services Team,Ended
+804,C-15824,Thorrenholt North Payments,2026-11-09,2028-11-08,Services Team,Not Due Yet
+805,C-15834,Varrowbrook North Financial,2022-05-26,2024-05-25,Services Team,Ended
+806,C-15840,Varrowbrook North Financial,2024-05-26,2026-05-25,Services Team,Ended
+807,C-15846,Varrowbrook North Financial,2026-05-26,2027-05-25,Services Team,Renewal Agreed
+808,C-15850,Nevikley North Payments,2022-05-29,2024-05-27,Services Team,Ended
+809,C-15857,Nevikley North Payments,2024-05-28,2025-05-27,Services Team,Ended
+810,C-15869,Nevikley North Payments,2025-05-28,2026-05-27,Services Team,Ended
+811,C-15873,Rowenlund North Financial,2022-05-30,2024-05-27,Services Team,Ended
+812,C-15879,Rowenlund North Financial,2024-05-28,2026-05-27,Services Team,Ended
+813,C-15885,Ulverdale North Insurance,2023-08-16,2025-08-15,Services Team,Ended
+814,C-15894,Ulverdale North Insurance,2025-08-16,2027-08-15,Services Team,Not Due Yet
+815,C-15900,Merrowley North Payments,2023-08-18,2025-08-17,Services Team,Ended
+816,C-15911,Merrowley North Payments,2025-08-18,2026-08-17,Services Team,Ended
+817,C-15915,Merrowley North Payments,2026-08-18,2027-08-17,Services Team,Not Due Yet
+818,C-15922,Vestrinholt North Insurance,2023-03-03,2026-03-02,Services Team,Ended
+819,C-15929,Vestrinholt North Insurance,2026-03-03,2028-03-02,Services Team,Not Due Yet
+820,C-15934,Wexenhaven North Financial,2023-09-28,2025-09-27,Services Team,Ended
+821,C-15943,Kestrindale North Payments,2022-02-24,2025-02-23,Services Team,Ended
+822,C-15947,Kestrindale North Payments,2025-02-24,2028-02-23,Services Team,Not Due Yet
+823,C-15954,Kelmmoor North Insurance,2023-01-15,2025-01-14,Services Team,Ended
+824,C-15967,Kelmmoor North Insurance,2025-01-15,2027-01-14,Services Team,Renewal Agreed
+825,C-15969,Caldormere North Counsel,2023-03-09,2025-03-08,Services Team,Ended
+826,C-15981,Caldormere North Counsel,2025-03-09,2027-03-08,Services Team,In Negotiation
+827,C-15984,Tarrinhaven North Counsel,2023-06-20,2025-06-19,Services Team,Ended
+828,C-15995,Tarrinhaven North Counsel,2025-06-20,2028-06-19,Services Team,Not Due Yet
+829,C-15998,Caldorlund North Counsel,2022-03-05,2024-03-04,Services Team,Ended
+830,C-16005,Caldorlund North Counsel,2024-03-05,2025-03-04,Services Team,Ended
+831,C-16011,Caldorlund North Counsel,2025-03-05,2027-03-04,Services Team,No Decision Yet
+832,C-16018,Wexenstead North Law Group,2022-10-06,2024-10-05,Services Team,Ended
+833,C-16029,Wexenstead North Law Group,2024-10-06,2026-10-05,Services Team,Ended
+834,C-16034,Wexenstead North Law Group,2026-10-06,2028-10-05,Services Team,Not Due Yet
+835,C-16040,Selwenlund North Law Group,2022-06-03,2024-06-02,Services Team,Ended
+836,C-16048,Selwenlund North Law Group,2024-06-03,2027-06-02,Services Team,No Decision Yet
+837,C-16058,Dorrinvane North Legal,2022-10-14,2024-10-13,Services Team,Ended
+838,C-16062,Dorrinvane North Legal,2024-10-14,2026-10-13,Services Team,Ended
+839,C-16066,Dorrinvane North Legal,2026-10-14,2029-10-13,Services Team,Not Due Yet
+840,C-16074,Thorrendale North Counsel,2023-05-10,2024-05-09,Services Team,Ended
+841,C-16081,Thorrendale North Counsel,2024-05-10,2026-05-09,Services Team,Ended
+842,C-16093,Thorrendale North Counsel,2026-05-10,2028-05-09,Services Team,Not Due Yet
+843,C-16100,Varrowvane North Legal,2023-10-23,2024-10-22,Services Team,Ended
+844,C-16101,Varrowvane North Legal,2024-10-23,2026-10-22,Services Team,Ended
+845,C-16108,Varrowvane North Legal,2026-10-23,2027-10-22,Services Team,Not Due Yet
+846,C-16121,Merrowgate North Legal,2023-08-03,2025-08-02,Services Team,Ended
+847,C-16123,Merrowgate North Legal,2025-08-03,2026-08-02,Services Team,Ended
+848,C-16130,Merrowgate North Legal,2026-08-03,2027-08-02,Services Team,Not Due Yet
+849,C-16139,Wexenlund North Counsel,2023-03-03,2025-03-02,Services Team,Ended
+850,C-16145,Wexenlund North Counsel,2025-03-03,2028-03-02,Services Team,Not Due Yet
+851,C-16153,Vestrinlund North Legal,2023-06-07,2025-06-06,Services Team,Ended
+852,C-16163,Vestrinlund North Legal,2025-06-07,2027-06-06,Services Team,No Decision Yet
+853,C-16164,Dorrinmoor North Counsel,2023-06-04,2025-06-03,Services Team,Ended
+854,C-16171,Dorrinmoor North Counsel,2025-06-04,2027-06-03,Services Team,In Negotiation
+855,C-16182,Brenncroft North Law Group,2022-02-21,2024-02-20,Services Team,Ended
+856,C-16190,Brenncroft North Law Group,2024-02-21,2026-02-20,Services Team,Ended
+857,C-16194,Brenncroft North Law Group,2026-02-21,2027-02-20,Services Team,In Negotiation
+858,C-16205,Zellenhaven North Legal,2023-04-12,2024-04-11,Services Team,Ended
+859,C-16208,Zellenhaven North Legal,2024-04-12,2025-04-11,Services Team,Ended
+860,C-16215,Zellenhaven North Legal,2025-04-12,2028-04-11,Services Team,Not Due Yet
+861,C-16220,Greskholt North Legal,2023-02-14,2026-02-13,Services Team,Ended
+862,C-16227,Greskholt North Legal,2026-02-14,2027-02-13,Services Team,No Decision Yet
+863,C-16239,Farrelfell North Law Group,2022-07-31,2024-07-27,Services Team,Ended
+864,C-16243,Farrelfell North Law Group,2024-07-28,2027-07-27,Services Team,Not Due Yet
+865,C-16248,Greskdale North Law Group,2023-06-03,2025-06-02,Services Team,Ended
+866,C-16257,Greskdale North Law Group,2025-06-03,2026-06-02,Services Team,Ended
+867,C-16266,Greskdale North Law Group,2026-06-03,2029-06-02,Services Team,Not Due Yet
+868,C-16271,Zellenholt North Law Group,2023-05-08,2026-05-07,Services Team,Ended
+869,C-16280,Zellenholt North Law Group,2026-05-08,2029-05-07,Services Team,Not Due Yet
+870,C-16284,Pellindale North Counsel,2022-12-14,2024-12-13,Services Team,Ended
+871,C-16295,Pellindale North Counsel,2024-12-14,2025-12-13,Services Team,Ended
+872,C-16297,Pellindale North Counsel,2025-12-14,2026-12-13,Services Team,Ended
+873,C-16307,Pellindale North Counsel,2026-12-14,2027-12-13,Services Team,Not Due Yet
+874,C-16317,Lathenmoor North Counsel,2023-02-10,2024-02-09,Services Team,Ended
+875,C-16324,Lathenmoor North Counsel,2024-02-10,2027-02-09,Services Team,In Negotiation
+876,C-16326,Selwenvane North Legal,2023-10-10,2026-10-09,Services Team,Ended
+877,C-16337,Selwenvane North Legal,2026-10-10,2029-10-09,Services Team,Not Due Yet
+878,C-16340,Orlenstead North Counsel,2023-01-07,2024-01-06,Services Team,Ended
+879,C-16351,Orlenstead North Counsel,2024-01-07,2026-01-06,Services Team,Ended
+880,C-16355,Orlenstead North Counsel,2026-01-07,2027-01-06,Services Team,Renewal Agreed
+881,C-16365,Morrinmoor North Law Group,2022-06-19,2024-06-18,Services Team,Ended
+882,C-16373,Morrinmoor North Law Group,2024-06-19,2027-06-18,Services Team,No Decision Yet
+883,C-16375,Merrowmere North Counsel,2022-09-22,2024-09-21,Services Team,Ended
+884,C-16384,Merrowmere North Counsel,2024-09-22,2027-09-21,Services Team,Not Due Yet
+885,C-16391,Lathenlund North Law Group,2022-02-04,2025-02-03,Services Team,Ended
+886,C-16398,Lathenlund North Law Group,2025-02-04,2026-02-03,Services Team,Ended
+887,C-16402,Lathenlund North Law Group,2026-02-04,2028-02-03,Services Team,Not Due Yet
+888,C-16412,Rowenholt North Legal,2022-07-13,2025-07-12,Services Team,Ended
+889,C-16420,Rowenholt North Legal,2025-07-13,2028-07-12,Services Team,Not Due Yet
+890,C-16429,Caldorfell North Legal,2022-08-08,2025-08-07,Services Team,Ended
+891,C-16436,Caldorfell North Legal,2025-08-08,2028-08-07,Services Team,Not Due Yet
+892,C-16441,Jorrenmere North Fleet,2023-10-09,2024-10-08,Supply Chain Team,Ended
+893,C-16448,Jorrenmere North Fleet,2024-10-09,2027-10-08,Supply Chain Team,Not Due Yet
+894,C-16451,Rowenbrook North Equipment,2023-10-12,2026-10-11,Supply Chain Team,Ended
+895,C-16458,Rowenbrook North Equipment,2026-10-12,2028-10-11,Supply Chain Team,Not Due Yet
+896,C-16466,Garrowmere North Rentals,2023-08-30,2026-08-27,Supply Chain Team,Ended
+897,C-16476,Garrowmere North Rentals,2026-08-28,2029-08-27,Supply Chain Team,Not Due Yet
+898,C-16479,Elvanhaven North Rentals,2023-05-19,2025-05-18,Supply Chain Team,Ended
+899,C-16490,Elvanhaven North Rentals,2025-05-19,2026-05-18,Supply Chain Team,Ended
+900,C-16498,Elvanhaven North Rentals,2026-05-19,2028-05-18,Supply Chain Team,Not Due Yet
+901,C-16501,Dreskgate North Fleet,2022-06-13,2024-06-12,Supply Chain Team,Ended
+902,C-16510,Dreskgate North Fleet,2024-06-13,2027-06-12,Supply Chain Team,In Negotiation
+903,C-16514,Varrowmere North Fleet,2022-09-22,2024-09-21,Supply Chain Team,Ended
+904,C-16527,Varrowmere North Fleet,2024-09-22,2025-09-21,Supply Chain Team,Ended
+905,C-16534,Varrowmere North Fleet,2025-09-22,2028-09-21,Supply Chain Team,Not Due Yet
+906,C-16540,Elvanstead North Equipment,2022-09-28,2025-09-27,Supply Chain Team,Ended
+907,C-16545,Elvanstead North Equipment,2025-09-28,2027-09-27,Supply Chain Team,Not Due Yet
+908,C-16553,Lathenholt North Fleet,2022-06-04,2024-06-03,Supply Chain Team,Ended
+909,C-16560,Lathenholt North Fleet,2024-06-04,2025-06-03,Supply Chain Team,Ended
+910,C-16567,Lathenholt North Fleet,2025-06-04,2026-06-03,Supply Chain Team,Ended
+911,C-16573,Lathenholt North Fleet,2026-06-04,2027-06-03,Supply Chain Team,Renewal Agreed
+912,C-16581,Yarrelgate North Rentals,2023-09-29,2024-09-27,Supply Chain Team,Ended
+913,C-16589,Yarrelgate North Rentals,2024-09-28,2026-09-27,Supply Chain Team,Ended
+914,C-16593,Yarrelgate North Rentals,2026-09-28,2028-09-27,Supply Chain Team,Not Due Yet
+915,C-16604,Morrincroft North Rentals,2022-07-23,2024-07-22,Supply Chain Team,Ended
+916,C-16607,Morrincroft North Rentals,2024-07-23,2026-07-22,Supply Chain Team,Ended
+917,C-16616,Morrincroft North Rentals,2026-07-23,2028-07-22,Supply Chain Team,Not Due Yet
+918,C-16624,Kestrinlund North Equipment,2023-07-05,2026-07-04,Supply Chain Team,Ended
+919,C-16630,Kestrinlund North Equipment,2026-07-05,2029-07-04,Supply Chain Team,Not Due Yet
+920,C-16636,Farreldale North Equipment,2023-07-02,2025-07-01,Supply Chain Team,Ended
+921,C-16643,Farreldale North Equipment,2025-07-02,2027-07-01,Supply Chain Team,Not Due Yet
+922,C-16647,Garrowvane North Equipment,2023-07-05,2025-07-04,Supply Chain Team,Ended
+923,C-16660,Garrowvane North Equipment,2025-07-05,2028-07-04,Supply Chain Team,Not Due Yet
+924,C-16665,Garrowlund North Equipment,2022-08-26,2025-08-25,Supply Chain Team,Ended
+925,C-16670,Garrowlund North Equipment,2025-08-26,2028-08-25,Supply Chain Team,Not Due Yet
+926,C-16681,Emvargate North Rentals,2023-09-05,2026-09-04,Supply Chain Team,Ended
+927,C-16685,Emvargate North Rentals,2026-09-05,2029-09-04,Supply Chain Team,Not Due Yet
+928,C-16692,Dreskstead North Equipment,2022-05-07,2025-05-06,Supply Chain Team,Ended
+929,C-16701,Dreskstead North Equipment,2025-05-07,2027-05-06,Supply Chain Team,No Decision Yet
+930,C-16708,Corvingate North Equipment,2023-07-23,2024-07-22,Supply Chain Team,Ended
+931,C-16713,Corvingate North Equipment,2024-07-23,2027-07-22,Supply Chain Team,Not Due Yet
+932,C-16723,Prenncroft North Equipment,2022-08-29,2024-08-27,Supply Chain Team,Ended
+933,C-16729,Prenncroft North Equipment,2024-08-28,2026-08-27,Supply Chain Team,Ended
+934,C-16734,Prenncroft North Equipment,2026-08-28,2029-08-27,Supply Chain Team,Not Due Yet
+935,C-16741,Vestrinvane North Equipment,2023-09-28,2026-09-27,Supply Chain Team,Ended
+936,C-16748,Vestrinvane North Equipment,2026-09-28,2028-09-27,Supply Chain Team,Not Due Yet
+937,C-16758,Fenvarley North Rentals,2022-08-17,2024-08-16,Supply Chain Team,Ended
+938,C-16762,Fenvarley North Rentals,2024-08-17,2026-08-16,Supply Chain Team,Ended
+939,C-16771,Fenvarley North Rentals,2026-08-17,2027-08-16,Supply Chain Team,Not Due Yet
+940,C-16773,Lowenwick North Equipment,2022-04-23,2024-04-22,Supply Chain Team,Ended
+941,C-16782,Lowenwick North Equipment,2024-04-23,2026-04-22,Supply Chain Team,Ended
+942,C-16790,Lowenwick North Equipment,2026-04-23,2029-04-22,Supply Chain Team,Not Due Yet
+943,C-16799,Orlenbrook North Fleet,2023-09-25,2025-09-24,Supply Chain Team,Ended
+944,C-16803,Orlenbrook North Fleet,2025-09-25,2027-09-24,Supply Chain Team,Not Due Yet
+945,C-16811,Isterdale North Equipment,2022-11-12,2025-11-11,Supply Chain Team,Ended
+946,C-16816,Isterdale North Equipment,2025-11-12,2028-11-11,Supply Chain Team,Not Due Yet
+947,C-16828,Thorrenlund North Equipment,2023-06-14,2026-06-13,Supply Chain Team,Ended
+948,C-16834,Dreskdale North Equipment,2022-10-08,2025-10-07,Supply Chain Team,Ended
+949,C-16839,Dreskdale North Equipment,2025-10-08,2026-10-07,Supply Chain Team,Ended
+950,C-16846,Dreskdale North Equipment,2026-10-08,2028-10-07,Supply Chain Team,Not Due Yet
+951,C-16856,Heskmere North Fleet,2023-01-02,2026-01-01,Supply Chain Team,Ended
+952,C-16863,Heskmere North Fleet,2026-01-02,2028-01-01,Supply Chain Team,Not Due Yet
+953,C-16864,Rowenstead North Equipment,2022-04-12,2024-04-11,Supply Chain Team,Ended
+954,C-16871,Rowenstead North Equipment,2024-04-12,2027-04-11,Supply Chain Team,No Decision Yet
+955,C-16883,Selwenmoor North Data,2023-05-22,2025-05-21,Technology Team,Ended
+956,C-16890,Selwenmoor North Data,2025-05-22,2027-05-21,Technology Team,No Decision Yet
+957,C-16893,Hollvarley North Research,2023-04-24,2026-04-23,Technology Team,Ended
+958,C-16900,Hollvarley North Research,2026-04-24,2029-04-23,Technology Team,Not Due Yet
+959,C-16911,Vestrinmere North Research,2023-07-14,2026-07-13,Technology Team,Ended
+960,C-16914,Vestrinmere North Research,2026-07-14,2028-07-13,Technology Team,Not Due Yet
+961,C-16925,Garrowdale North Research,2022-09-19,2024-09-18,Technology Team,Ended
+962,C-16930,Garrowdale North Research,2024-09-19,2026-09-18,Technology Team,Ended
+963,C-16937,Garrowdale North Research,2026-09-19,2027-09-18,Technology Team,Not Due Yet
+964,C-16947,Selwencroft North Insights,2023-06-24,2024-06-23,Technology Team,Ended
+965,C-16953,Selwencroft North Insights,2024-06-24,2027-06-23,Technology Team,In Negotiation
+966,C-16959,Yarrelbrook North Data,2022-11-18,2024-11-17,Technology Team,Ended
+967,C-16963,Yarrelbrook North Data,2024-11-18,2026-11-17,Technology Team,Ended
+968,C-16972,Neviklund North Research,2023-07-01,2024-06-30,Technology Team,Ended
+969,C-16982,Neviklund North Research,2024-07-01,2025-06-30,Technology Team,Ended
+970,C-16983,Neviklund North Research,2025-07-01,2027-06-30,Technology Team,Not Due Yet
+971,C-16994,Quorrenmere North Research,2023-08-09,2025-08-08,Technology Team,Ended
+972,C-16997,Quorrenmere North Research,2025-08-09,2026-08-08,Technology Team,Ended
+973,C-17006,Quorrenmere North Research,2026-08-09,2028-08-08,Technology Team,Not Due Yet
+974,C-17016,Corvinstead North Data,2022-09-15,2025-09-14,Technology Team,Ended
+975,C-17021,Corvinstead North Data,2025-09-15,2026-09-14,Technology Team,Ended
+976,C-17025,Corvinstead North Data,2026-09-15,2028-09-14,Technology Team,Not Due Yet
+977,C-17034,Quorrenholt North Research,2023-04-16,2024-04-15,Technology Team,Ended
+978,C-17042,Quorrenholt North Research,2024-04-16,2025-04-15,Technology Team,Ended
+979,C-17046,Quorrenholt North Research,2025-04-16,2026-04-15,Technology Team,Ended
+980,C-17057,Quorrenholt North Research,2026-04-16,2028-04-15,Technology Team,Not Due Yet
+981,C-17065,Brennwick North Insights,2023-09-26,2024-09-25,Technology Team,Ended
+982,C-17067,Brennwick North Insights,2024-09-26,2025-09-25,Technology Team,Ended
+983,C-17080,Brennwick North Insights,2025-09-26,2027-09-25,Technology Team,Not Due Yet
+984,C-17081,Merrowcroft North Insights,2022-10-05,2024-10-04,Technology Team,Ended
+985,C-17094,Merrowcroft North Insights,2024-10-05,2026-10-04,Technology Team,Ended
+986,C-17097,Merrowcroft North Insights,2026-10-05,2029-10-04,Technology Team,Not Due Yet
+987,C-17104,Merrowmoor North Data,2023-03-14,2024-03-13,Technology Team,Ended
+988,C-17115,Merrowmoor North Data,2024-03-14,2026-03-13,Technology Team,Ended
+989,C-17121,Emvarley North Insights,2023-07-20,2025-07-19,Technology Team,Ended
+990,C-17129,Emvarley North Insights,2025-07-20,2026-07-19,Technology Team,Ended
+991,C-17132,Emvarley North Insights,2026-07-20,2027-07-19,Technology Team,Not Due Yet
+992,C-17142,Greskvane North Insights,2023-10-08,2025-10-07,Technology Team,Ended
+993,C-17147,Greskvane North Insights,2025-10-08,2027-10-07,Technology Team,Not Due Yet
+994,C-17153,Prenngate North Research,2022-10-28,2024-10-27,Technology Team,Ended
+995,C-17161,Prenngate North Research,2024-10-28,2025-10-27,Technology Team,Ended
+996,C-17165,Prenngate North Research,2025-10-28,2027-10-27,Technology Team,Not Due Yet
+997,C-17176,Hesklund North Data,2023-05-23,2025-05-22,Technology Team,Ended
+998,C-17179,Hesklund North Data,2025-05-23,2027-05-22,Technology Team,Renewal Agreed
+999,C-17192,Tarrindale North Data,2023-11-23,2024-11-22,Technology Team,Ended
+1000,C-17199,Tarrindale North Data,2024-11-23,2026-11-22,Technology Team,Ended
+1001,C-17203,Tarrindale North Data,2026-11-23,2029-11-22,Technology Team,Not Due Yet
+1002,C-17213,Quorrencroft North Insights,2022-05-18,2025-05-17,Technology Team,Ended
+1003,C-17220,Quorrencroft North Insights,2025-05-18,2027-05-17,Technology Team,Renewal Agreed
+1004,C-17223,Emvarbrook North Data,2022-06-18,2024-06-17,Technology Team,Ended
+1005,C-17228,Emvarbrook North Data,2024-06-18,2026-06-17,Technology Team,Ended
+1006,C-17239,Emvarbrook North Data,2026-06-18,2028-06-17,Technology Team,Not Due Yet
+1007,C-17246,Selwenhaven North Insights,2023-08-18,2024-08-17,Technology Team,Ended
+1008,C-17252,Selwenhaven North Insights,2024-08-18,2025-08-17,Technology Team,Ended
+1009,C-17256,Selwenhaven North Insights,2025-08-18,2028-08-17,Technology Team,Not Due Yet
+1010,C-17268,Selwenbrook North Research,2023-07-02,2024-07-01,Technology Team,Ended
+1011,C-17270,Selwenbrook North Research,2024-07-02,2026-07-01,Technology Team,Ended
+1012,C-17283,Selwenbrook North Research,2026-07-02,2029-07-01,Technology Team,Not Due Yet
+1013,C-17286,Emvarmoor North Insights,2023-09-22,2025-09-21,Technology Team,Ended
+1014,C-17292,Emvarmoor North Insights,2025-09-22,2027-09-21,Technology Team,Not Due Yet
+1015,C-17304,Rowenfell North Research,2023-06-21,2025-06-20,Technology Team,Ended
+1016,C-17305,Rowenfell North Research,2025-06-21,2027-06-20,Technology Team,In Negotiation
+1017,C-17314,Quorrenmoor North Research,2023-10-30,2024-10-27,Technology Team,Ended
+1018,C-17319,Quorrenmoor North Research,2024-10-28,2026-10-27,Technology Team,Ended
+1019,C-17332,Quorrenmoor North Research,2026-10-28,2028-10-27,Technology Team,Not Due Yet
+1020,C-17337,Ostrelley North Research,2022-09-23,2025-09-22,Technology Team,Ended
+1021,C-17343,Ostrelley North Research,2025-09-23,2026-09-22,Technology Team,Ended
+1022,C-17348,Ostrelley North Research,2026-09-23,2028-09-22,Technology Team,Not Due Yet
+1023,C-17354,Strelkley North Data,2022-02-25,2024-02-24,Technology Team,Ended
+1024,C-17364,Strelkley North Data,2024-02-25,2027-02-24,Technology Team,In Negotiation
+1025,C-17374,Fenvargate North Insights,2022-02-07,2025-02-06,Technology Team,Ended
+1026,C-17380,Fenvargate North Insights,2025-02-07,2027-02-06,Technology Team,Renewal Agreed
+1027,C-17385,Thorrenwick North Research,2023-03-20,2026-03-19,Technology Team,Ended
+1028,C-17395,Thorrenwick North Research,2026-03-20,2027-03-19,Technology Team,In Negotiation
+1029,C-17400,Hollvarfell North Venues,2023-08-28,2025-08-27,Services Team,Ended
+1030,C-17406,Hollvarfell North Venues,2025-08-28,2027-08-27,Services Team,Not Due Yet
+1031,C-17414,Rowenwick North Catering,2022-07-14,2025-07-13,Services Team,Ended
+1032,C-17417,Rowenwick North Catering,2025-07-14,2027-07-13,Services Team,Not Due Yet
+1033,C-17427,Greskgate North Venues,2023-10-02,2024-10-01,Services Team,Ended
+1034,C-17437,Greskgate North Venues,2024-10-02,2026-10-01,Services Team,Ended
+1035,C-17441,Farrelmere North Events,2023-03-17,2025-03-16,Services Team,Ended
+1036,C-17447,Farrelmere North Events,2025-03-17,2027-03-16,Services Team,No Decision Yet
+1037,C-17455,Selwenmere North Catering,2023-12-11,2024-12-10,Services Team,Ended
+1038,C-17465,Selwenmere North Catering,2024-12-11,2027-12-10,Services Team,Not Due Yet
+1039,C-17471,Zellenvane North Events,2022-03-17,2024-03-16,Services Team,Ended
+1040,C-17476,Zellenvane North Events,2024-03-17,2025-03-16,Services Team,Ended
+1041,C-17486,Zellenvane North Events,2025-03-17,2028-03-16,Services Team,Not Due Yet
+1042,C-17489,Emvarvane North Venues,2022-04-25,2024-04-24,Services Team,Ended
+1043,C-17499,Emvarvane North Venues,2024-04-25,2025-04-24,Services Team,Ended
+1044,C-17503,Emvarvane North Venues,2025-04-25,2027-04-24,Services Team,In Negotiation
+1045,C-17508,Pellinfell North Events,2023-08-04,2024-08-03,Services Team,Ended
+1046,C-17515,Pellinfell North Events,2024-08-04,2026-08-03,Services Team,Ended
+1047,C-17523,Pellinfell North Events,2026-08-04,2028-08-03,Services Team,Not Due Yet
+1048,C-17531,Lathenvane North Catering,2022-12-30,2024-12-27,Services Team,Ended
+1049,C-17539,Lathenvane North Catering,2024-12-28,2027-12-27,Services Team,Not Due Yet
+1050,C-17543,Prennhaven North Events,2023-05-13,2026-05-12,Services Team,Ended
+1051,C-17551,Corvinwick North Catering,2022-10-29,2025-10-27,Services Team,Ended
+1052,C-17557,Corvinwick North Catering,2025-10-28,2026-10-27,Services Team,Ended
+1053,C-17565,Corvinwick North Catering,2026-10-28,2029-10-27,Services Team,Not Due Yet
+1054,C-17577,Elvanfell North Catering,2022-05-12,2024-05-11,Services Team,Ended
+1055,C-17581,Elvanfell North Catering,2024-05-12,2027-05-11,Services Team,In Negotiation
+1056,C-17591,Orlenfell North Events,2023-04-07,2026-04-06,Services Team,Ended
+1057,C-17597,Orlenfell North Events,2026-04-07,2028-04-06,Services Team,Not Due Yet
+1058,C-17605,Elvanmere North Catering,2022-10-08,2024-10-07,Services Team,Ended
+1059,C-17612,Elvanmere North Catering,2024-10-08,2026-10-07,Services Team,Ended
+1060,C-17618,Elvanmere North Catering,2026-10-08,2029-10-07,Services Team,Not Due Yet
+1061,C-17622,Dreskbrook North Venues,2022-03-12,2024-03-11,Services Team,Ended
+1062,C-17633,Dreskbrook North Venues,2024-03-12,2026-03-11,Services Team,Ended
+1063,C-17640,Dreskbrook North Venues,2026-03-12,2029-03-11,Services Team,Not Due Yet
+1064,C-17647,Dorrincroft North Events,2023-10-07,2026-10-06,Services Team,Ended
+1065,C-17651,Dorrincroft North Events,2026-10-07,2028-10-06,Services Team,Not Due Yet
+1066,C-17656,Quorrenley North Events,2023-02-27,2025-02-26,Services Team,Ended
+1067,C-17665,Quorrenley North Events,2025-02-27,2027-02-26,Services Team,In Negotiation
+1068,C-17671,Morrinfell North Events,2023-10-07,2025-10-06,Services Team,Ended
+1069,C-17678,Morrinfell North Events,2025-10-07,2027-10-06,Services Team,Not Due Yet
+1070,C-17687,Pellinlund North Catering,2022-04-10,2024-04-09,Services Team,Ended
+1071,C-17692,Pellinlund North Catering,2024-04-10,2025-04-09,Services Team,Ended
+1072,C-17698,Pellinlund North Catering,2025-04-10,2027-04-09,Services Team,In Negotiation
+1073,C-17710,Fenvarcroft North Venues,2023-02-23,2024-02-22,Services Team,Ended
+1074,C-17716,Fenvarcroft North Venues,2024-02-23,2025-02-22,Services Team,Ended
+1075,C-17718,Fenvarcroft North Venues,2025-02-23,2027-02-22,Services Team,In Negotiation
+1076,C-17727,Fenvarbrook North Venues,2023-09-21,2026-09-20,Services Team,Ended
+1077,C-17734,Fenvarbrook North Venues,2026-09-21,2029-09-20,Services Team,Not Due Yet
+1078,C-17742,Yarrelley North Venues,2022-03-26,2024-03-25,Services Team,Ended
+1079,C-17747,Yarrelley North Venues,2024-03-26,2026-03-25,Services Team,Ended
+1080,C-17756,Yarrelley North Venues,2026-03-26,2028-03-25,Services Team,Not Due Yet
+1081,C-17762,Corvinholt North Events,2023-07-24,2025-07-23,Services Team,Ended
+1082,C-17769,Corvinholt North Events,2025-07-24,2027-07-23,Services Team,Not Due Yet
+1083,C-17775,Yarrellund North Events,2023-02-27,2025-02-26,Services Team,Ended
+1084,C-17784,Yarrellund North Events,2025-02-27,2027-02-26,Services Team,In Negotiation
+1085,C-17792,Quorrenlund North Events,2023-03-31,2026-03-27,Services Team,Ended
+1086,C-17795,Quorrenlund North Events,2026-03-28,2028-03-27,Services Team,Not Due Yet

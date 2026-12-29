@@ -1,0 +1,141 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Spend Overview, Hide Filters",
+  "name": "1ed73361f8db8e6d226e",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "cb9491f4963162bc6b69",
+      "50bb42374c4484c3fe68",
+      "4a2eb93d96d3b0112edc",
+      "d8aefba81ff7375dc8f3",
+      "f56ce59953f3ddb88323",
+      "a0c95c7968e33cdccdfd",
+      "7ba42a94b4db4b52e70b",
+      "04229c9ce636636cedaa",
+      "d37819ec8f2c3f08c016",
+      "f6445d57b0ca6431d544",
+      "4c2c20ff49ab24b2f6f6",
+      "b52df7c2b4fab1029f6a"
+    ],
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "7e240bc3eaad3c0d81e4",
+    "sections": {
+      "7e240bc3eaad3c0d81e4": {
+        "visualContainers": {
+          "cb9491f4963162bc6b69": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "50bb42374c4484c3fe68": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "4a2eb93d96d3b0112edc": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "d8aefba81ff7375dc8f3": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "f56ce59953f3ddb88323": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "a0c95c7968e33cdccdfd": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "7ba42a94b4db4b52e70b": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "04229c9ce636636cedaa": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "d37819ec8f2c3f08c016": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "f6445d57b0ca6431d544": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "4c2c20ff49ab24b2f6f6": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "b52df7c2b4fab1029f6a": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

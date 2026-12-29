@@ -1,0 +1,14 @@
+On Contract % =
+DIVIDE ( [On Contract Spend] + 0, [Spend] )
+
+On Contract Spend =
+VAR _First = [Period Start]
+VAR _Last = [Period End]
+RETURN
+    CALCULATE (
+        [On Contract Spend (All Dates)],
+        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+    )
+
+On Contract Spend (All Dates) =
+CALCULATE ( SUM ( Spend[Amount] ), KEEPFILTERS ( Spend[Contract Status] = "On Contract" ) )

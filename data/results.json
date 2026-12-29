@@ -1,0 +1,129 @@
+{
+ "by_category": [
+  {
+   "category": "Technology",
+   "spend_2025": 101161898.07,
+   "spend_2026": 129334326.58,
+   "change": 28172428.51
+  },
+  {
+   "category": "Logistics",
+   "spend_2025": 49131270.56,
+   "spend_2026": 55496007.55,
+   "change": 6364736.99
+  },
+  {
+   "category": "Talent",
+   "spend_2025": 33721808.97,
+   "spend_2026": 38144696.79,
+   "change": 4422887.82
+  },
+  {
+   "category": "Legal",
+   "spend_2025": 15813592.11,
+   "spend_2026": 18854289.79,
+   "change": 3040697.68
+  },
+  {
+   "category": "Facilities",
+   "spend_2025": 64363214.06,
+   "spend_2026": 67064147.08,
+   "change": 2700933.02
+  },
+  {
+   "category": "Operating Supplies",
+   "spend_2025": 30326143.31,
+   "spend_2026": 32888195.02,
+   "change": 2562051.71
+  },
+  {
+   "category": "Data and Research",
+   "spend_2025": 8334698.95,
+   "spend_2026": 10657105.56,
+   "change": 2322406.61
+  },
+  {
+   "category": "Financial Services",
+   "spend_2025": 21804092.77,
+   "spend_2026": 23137827.72,
+   "change": 1333734.95
+  },
+  {
+   "category": "Fleet and Equipment",
+   "spend_2025": 15795378.5,
+   "spend_2026": 16556182.83,
+   "change": 760804.33
+  },
+  {
+   "category": "Events",
+   "spend_2025": 8028947.18,
+   "spend_2026": 8632554.24,
+   "change": 603607.06
+  },
+  {
+   "category": "Marketing",
+   "spend_2025": 50564130.31,
+   "spend_2026": 45324329.67,
+   "change": -5239800.64
+  },
+  {
+   "category": "Professional Services",
+   "spend_2025": 65776584.42,
+   "spend_2026": 55976876.08,
+   "change": -9799708.34
+  }
+ ],
+ "contract_coverage": [
+  {
+   "year": 2025,
+   "spend": 464821759.21,
+   "on_contract": 335900912.42,
+   "expired": 2004150.84,
+   "no_contract": 126916695.95
+  },
+  {
+   "year": 2026,
+   "spend": 502066538.91,
+   "on_contract": 356306209.33,
+   "expired": 23648833.43,
+   "no_contract": 122111496.15
+  }
+ ],
+ "suppliers": {
+  "suppliers": 814,
+  "suppliers_for_80_percent": 157,
+  "top_10_share": 0.2393
+ },
+ "contracts_ending": {
+  "contracts_ending": 43,
+  "spend_last_12_months": 34802714.67,
+  "no_decision": 20
+ },
+ "checks": [
+  [
+   "2026 spend by category equals total 2026 spend",
+   502066538.91,
+   502066538.91
+  ],
+  [
+   "On contract, expired, and no contract add up to 2026 spend",
+   502066538.91,
+   502066538.91
+  ],
+  [
+   "Invoices minus credits equals all spend",
+   1388934092.98,
+   1388934092.98
+  ],
+  [
+   "Invoices whose stored contract status differs from the dates",
+   0,
+   0.0
+  ],
+  [
+   "Invoice count before and after joining every dimension",
+   32997.0,
+   32997.0
+  ]
+ ]
+}

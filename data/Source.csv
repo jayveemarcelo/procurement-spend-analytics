@@ -1,0 +1,6 @@
+SourceKey,Source System,What It Holds
+1,Main ERP,Most invoices and utilities
+2,Purchasing Platform,Orders with a PO number
+3,Legal Billing,Law firm invoices
+4,Corporate Cards,"Card purchases under $25,000"
+5,Acquired Business ERP,Company bought in April 2025

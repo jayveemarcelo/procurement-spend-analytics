@@ -1,0 +1,12 @@
+Spend Last Year =
+VAR _First = [Period Start]
+VAR _Last = [Period End]
+VAR _Days =
+    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+VAR _YearEarlier =
+    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+RETURN
+    IF (
+        [Has Earlier Year],
+        CALCULATE ( [Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+    )

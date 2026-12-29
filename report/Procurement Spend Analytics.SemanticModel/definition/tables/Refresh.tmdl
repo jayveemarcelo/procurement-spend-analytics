@@ -1,0 +1,18 @@
+/// Time of the last refresh, in Pacific time.
+table 'Refresh'
+
+	column 'Refreshed At'
+		isHidden
+		dataType: dateTime
+		formatString: General Date
+		summarizeBy: none
+		sourceColumn: Refreshed At
+
+	partition 'Refresh' = m
+		mode: import
+		source =
+				// -8 is Pacific standard time. The service runs in UTC.
+				let
+				    Source = #table(type table [#"Refreshed At" = datetime], {{DateTimeZone.RemoveZone(DateTimeZone.SwitchZone(DateTimeZone.UtcNow(), -8))}})
+				in
+				    Source

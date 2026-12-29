@@ -1,0 +1,58 @@
+/// Choices for the period at the top of each page. Dates come from the latest invoice, so a period never runs past the data.
+table Period
+
+	column Period
+		isKey
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Period
+		sortByColumn: Order
+
+	column Order
+		isHidden
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Order
+
+	column 'Start Date'
+		isHidden
+		dataType: dateTime
+		formatString: mmm d, yyyy
+		summarizeBy: none
+		sourceColumn: Start Date
+
+	column 'End Date'
+		isHidden
+		dataType: dateTime
+		formatString: mmm d, yyyy
+		summarizeBy: none
+		sourceColumn: End Date
+
+	column Phrase
+		isHidden
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Phrase
+
+	partition Period = m
+		mode: import
+		source =
+				let
+				    Last = List.Max(Spend[Invoice Date]),
+				    Month = Date.StartOfMonth(Last),
+				    Quarter = Date.StartOfQuarter(Last),
+				    Year = Date.StartOfYear(Last),
+				    DayBefore = (d) => Date.AddDays(d, -1),
+				    Source = #table(type table [Period = text, Order = Int64.Type, #"Start Date" = date, #"End Date" = date, Phrase = text], {
+				        {"This Month", 1, Month, Last, "this month"},
+				        {"Last Month", 2, Date.AddMonths(Month, -1), DayBefore(Month), "last month"},
+				        {"This Quarter", 3, Quarter, Last, "this quarter"},
+				        {"Last Quarter", 4, Date.AddQuarters(Quarter, -1), DayBefore(Quarter), "last quarter"},
+				        {"This Year", 5, Year, Last, "this year"},
+				        {"Last Year", 6, Date.AddYears(Year, -1), DayBefore(Year), "last year"},
+				        {"Last 12 Months", 7, Date.AddDays(Date.AddMonths(Last, -12), 1), Last, "in the last 12 months"},
+				        {"2 Years Ago", 8, Date.AddYears(Year, -2), DayBefore(Date.AddYears(Year, -1)), "two years ago"},
+				        {"All Time", 9, Date.StartOfYear(List.Min(Spend[Invoice Date])), Last, "since January 2024"}
+				    })
+				in
+				    Source

@@ -1,0 +1,23 @@
+/// Whether an invoice names a contract in force.
+table 'Contract Status'
+
+	column 'Contract Status'
+		isKey
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Contract Status
+		sortByColumn: Order
+
+	column Order
+		isHidden
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Contract Status' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Contract Status" = text, Order = Int64.Type], {{"On Contract", 1}, {"Expired Contract", 2}, {"No Contract", 3}})
+				in
+				    Source

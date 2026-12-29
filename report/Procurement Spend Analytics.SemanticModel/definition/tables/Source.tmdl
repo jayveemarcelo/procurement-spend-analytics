@@ -1,0 +1,27 @@
+/// Systems the invoices come from.
+table Source
+
+	column SourceKey
+		isKey
+		isHidden
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: SourceKey
+
+	column 'Source System'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Source System
+
+	column 'What It Holds'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: What It Holds
+
+	partition Source = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [SourceKey = Int64.Type, #"Source System" = text, #"What It Holds" = text], {{1, "Main ERP", "Most invoices and utilities"}, {2, "Purchasing Platform", "Orders with a PO number"}, {3, "Legal Billing", "Law firm invoices"}, {4, "Corporate Cards", "Card purchases under $25,000"}, {5, "Acquired Business ERP", "Company bought in April 2025"}})
+				in
+				    Source

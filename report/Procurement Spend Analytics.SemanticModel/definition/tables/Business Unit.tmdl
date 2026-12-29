@@ -1,0 +1,22 @@
+/// The part of the company that spent the money.
+table 'Business Unit'
+
+	column UnitKey
+		isKey
+		isHidden
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: UnitKey
+
+	column 'Business Unit'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Business Unit
+
+	partition 'Business Unit' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [UnitKey = Int64.Type, #"Business Unit" = text], {{1, "Operations"}, {2, "Distribution"}, {3, "Product"}, {4, "Sales"}, {5, "Customer Service"}, {6, "Corporate"}})
+				in
+				    Source

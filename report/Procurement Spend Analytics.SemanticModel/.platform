@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Procurement Spend Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2c47e48d-46de-924c-cd8d-69f11195d84d"
+  }
+}

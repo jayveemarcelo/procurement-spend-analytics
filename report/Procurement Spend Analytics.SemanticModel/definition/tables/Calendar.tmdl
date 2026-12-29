@@ -1,0 +1,47 @@
+/// One row per day. The date table for invoices.
+table Calendar
+	dataCategory: Time
+
+	column Date
+		isKey
+		dataType: dateTime
+		formatString: mmm d, yyyy
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Start'
+
+	column 'Month Start'
+		isHidden
+		dataType: dateTime
+		formatString: mmm d, yyyy
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Days = List.Dates(#date(2024, 1, 1), 1096, #duration(1, 0, 0, 0)),
+				    Source = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
+				    AddYear = Table.AddColumn(Source, "Year", each Date.Year([Date]), Int64.Type),
+				    AddQuarter = Table.AddColumn(AddYear, "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				    AddMonth = Table.AddColumn(AddQuarter, "Month", each Date.ToText([Date], "MMM yy", "en-US"), type text),
+				    AddStart = Table.AddColumn(AddMonth, "Month Start", each Date.StartOfMonth([Date]), type date)
+				in
+				    AddStart

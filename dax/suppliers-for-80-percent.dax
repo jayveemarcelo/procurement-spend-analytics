@@ -1,0 +1,10 @@
+Suppliers for 80% =
+VAR _All = ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] )
+VAR _Goal = 0.8 * SUMX ( _All, [@Spend] )
+VAR _Running =
+    ADDCOLUMNS (
+        _All,
+        "@Larger", VAR _This = [@Spend] RETURN SUMX ( FILTER ( _All, [@Spend] > _This ), [@Spend] )
+    )
+RETURN
+    COUNTROWS ( FILTER ( _Running, [@Larger] < _Goal && [@Spend] > 0 ) )

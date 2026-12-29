@@ -1,0 +1,46 @@
+CategoryKey,Category,Subcategory
+1,Technology,Software Subscriptions
+2,Technology,Cloud Hosting
+3,Technology,IT Services
+4,Technology,Hardware
+5,Technology,Telecom
+6,Facilities,Leases
+7,Facilities,Maintenance
+8,Facilities,Utilities
+9,Facilities,Site Security
+10,Facilities,Cleaning
+11,Professional Services,Consulting
+12,Professional Services,Audit and Tax
+13,Professional Services,Engineering
+14,Professional Services,Project Staffing
+15,Logistics,Ground Freight
+16,Logistics,Parcel
+17,Logistics,Warehousing
+18,Logistics,Ocean Freight
+19,Marketing,Digital Advertising
+20,Marketing,Media Agencies
+21,Marketing,Creative Services
+22,Marketing,Sponsorships
+23,Talent,Contract Labor
+24,Talent,Recruiting
+25,Talent,Training
+26,Talent,Benefits Administration
+27,Operating Supplies,Repair Parts
+28,Operating Supplies,Packaging
+29,Operating Supplies,Safety Gear
+30,Operating Supplies,Office Supplies
+31,Financial Services,Insurance
+32,Financial Services,Payment Processing
+33,Financial Services,Banking Fees
+34,Legal,Outside Counsel
+35,Legal,Document Review
+36,Legal,Compliance
+37,Fleet and Equipment,Vehicle Leases
+38,Fleet and Equipment,Equipment Rental
+39,Fleet and Equipment,Fuel
+40,Data and Research,Market Data
+41,Data and Research,Research Reports
+42,Data and Research,Survey Panels
+43,Events,Conferences
+44,Events,Venues
+45,Events,Catering

@@ -1,0 +1,22 @@
+/// Supplier counts for the concentration chart.
+table 'Top Group'
+
+	column 'Top Suppliers'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Top Suppliers
+		sortByColumn: 'Number of Suppliers'
+
+	column 'Number of Suppliers'
+		isHidden
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Number of Suppliers
+
+	partition 'Top Group' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Top Suppliers" = text, #"Number of Suppliers" = Int64.Type], {{"Top 1", 1}, {"Top 5", 5}, {"Top 10", 10}, {"Top 25", 25}, {"Top 50", 50}, {"Top 100", 100}, {"Top 200", 200}})
+				in
+				    Source

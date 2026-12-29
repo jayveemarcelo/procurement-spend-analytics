@@ -1,0 +1,27 @@
+relationship 1a404b2b-5b5d-dd6e-5ad3-ddcbbcddc791
+	fromColumn: Spend.'Invoice Date'
+	toColumn: Calendar.Date
+
+relationship efe20e63-7a3c-bbb5-16d6-fd2ccacf52a6
+	fromColumn: Spend.SupplierKey
+	toColumn: Supplier.SupplierKey
+
+relationship 98ada2ad-15ab-27fb-0cf3-7a3c91a1c326
+	fromColumn: Spend.CategoryKey
+	toColumn: Category.CategoryKey
+
+relationship fc2d1cf2-b7df-ddcd-aab3-205eb0554e47
+	fromColumn: Spend.SourceKey
+	toColumn: Source.SourceKey
+
+relationship b52f1aa5-2fe1-853a-cd07-29ed5578ae66
+	fromColumn: Spend.UnitKey
+	toColumn: 'Business Unit'.UnitKey
+
+relationship 1e933ef1-5c90-6ed8-8326-ebf8fed594eb
+	fromColumn: Spend.ContractKey
+	toColumn: Contract.ContractKey
+
+relationship 1b911e00-0c75-517c-ab12-169944045a0e
+	fromColumn: Spend.'Contract Status'
+	toColumn: 'Contract Status'.'Contract Status'

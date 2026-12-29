@@ -1,0 +1,1022 @@
+/// All calculations in one place.
+table 'Key Measures'
+
+	/// First day of the period picked at the top of the page.
+	measure 'Period Start' = ```
+			MIN ( Period[Start Date] )
+			```
+		formatString: mmm d, yyyy
+		displayFolder: Period
+
+	/// Last day of the period. Never later than the latest invoice.
+	measure 'Period End' = ```
+			MAX ( Period[End Date] )
+			```
+		formatString: mmm d, yyyy
+		displayFolder: Period
+
+	/// Name of the period picked.
+	measure 'Period Name' = ```
+			SELECTEDVALUE ( Period[Period], "All Time" )
+			```
+		displayFolder: Period
+
+	/// The period worded for a sentence.
+	measure 'Period Phrase' = ```
+			SELECTEDVALUE ( Period[Phrase], "since January 2024" )
+			```
+		displayFolder: Period
+
+	/// Latest invoice date in the data.
+	measure 'Latest Invoice Date' = ```
+			CALCULATE ( MAX ( Spend[Invoice Date] ), REMOVEFILTERS () )
+			```
+		formatString: mmm d, yyyy
+		displayFolder: Period
+
+	/// True when the data goes back far enough to compare with a year earlier.
+	measure 'Has Earlier Year' = ```
+			EDATE ( [Period Start], -12 ) >= CALCULATE ( MIN ( 'Calendar'[Date] ), REMOVEFILTERS () )
+			```
+		displayFolder: Period
+
+	/// Invoices minus credits. Ignores the period.
+	measure 'Spend (All Dates)' = ```
+			SUM ( Spend[Amount] )
+			```
+		formatString: \$#,0
+		displayFolder: All Dates
+
+	/// Invoices minus credits.
+	measure 'Spend' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        [Spend (All Dates)],
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Spend
+
+	/// Invoices minus credits. Same days one year earlier.
+	measure 'Spend Last Year' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			VAR _Days =
+			    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+			VAR _YearEarlier =
+			    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+			RETURN
+			    IF (
+			        [Has Earlier Year],
+			        CALCULATE ( [Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Spend
+
+	/// Dollar change from the same days a year earlier.
+	measure 'Change in Spend' = ```
+			VAR _Before = [Spend Last Year]
+			RETURN
+			    IF ( NOT ISBLANK ( _Before ), [Spend] - _Before )
+			```
+		formatString: +\$#,0;-\$#,0;\$0
+		displayFolder: Spend
+
+	/// Percent change from the same days a year earlier.
+	measure 'Change %' = ```
+			VAR _Change = DIVIDE ( [Change in Spend], [Spend Last Year] )
+			RETURN
+			    IF ( NOT ISBLANK ( _Change ), ROUND ( _Change, 3 ) )
+			```
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Spend
+
+	/// Share of everything in the current selection.
+	measure 'Share of Spend' = ```
+			DIVIDE ( [Spend], CALCULATE ( [Spend], ALLSELECTED () ) )
+			```
+		formatString: 0.0%
+		displayFolder: Spend
+
+	/// Suppliers with at least one invoice. Ignores the period.
+	measure 'Suppliers (All Dates)' = ```
+			DISTINCTCOUNT ( Spend[SupplierKey] )
+			```
+		formatString: #,0
+		displayFolder: All Dates
+
+	/// Suppliers with at least one invoice.
+	measure 'Suppliers' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        [Suppliers (All Dates)],
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: #,0
+		displayFolder: Spend
+
+	/// Suppliers with at least one invoice. Same days one year earlier.
+	measure 'Suppliers Last Year' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			VAR _Days =
+			    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+			VAR _YearEarlier =
+			    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+			RETURN
+			    IF (
+			        [Has Earlier Year],
+			        CALCULATE ( [Suppliers (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+			    )
+			```
+		formatString: #,0
+		displayFolder: Spend
+
+	/// Number of invoices. Credits are left out. Ignores the period.
+	measure 'Invoices (All Dates)' = ```
+			CALCULATE ( COUNTROWS ( Spend ), KEEPFILTERS ( Spend[Line Type] = "Invoice" ) )
+			```
+		formatString: #,0
+		displayFolder: All Dates
+
+	/// Number of invoices. Credits are left out.
+	measure 'Invoices' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        [Invoices (All Dates)],
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: #,0
+		displayFolder: Spend
+
+	/// Number of invoices. Credits are left out. Same days one year earlier.
+	measure 'Invoices Last Year' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			VAR _Days =
+			    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+			VAR _YearEarlier =
+			    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+			RETURN
+			    IF (
+			        [Has Earlier Year],
+			        CALCULATE ( [Invoices (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+			    )
+			```
+		formatString: #,0
+		displayFolder: Spend
+
+	/// Spend divided by invoices.
+	measure 'Average Invoice' = ```
+			DIVIDE ( [Spend], [Invoices] )
+			```
+		formatString: \$#,0
+		displayFolder: Spend
+
+	/// Same days one year earlier.
+	measure 'Average Invoice Last Year' = ```
+			DIVIDE ( [Spend Last Year], [Invoices Last Year] )
+			```
+		formatString: \$#,0
+		displayFolder: Spend
+
+	/// All of 2024, whatever period is picked.
+	measure '2024 Full Year Spend' = ```
+			CALCULATE ( [Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), 'Calendar'[Year] = 2024 )
+			```
+		formatString: \$#,0
+		displayFolder: Spend by Year
+
+	/// All of 2025, whatever period is picked.
+	measure '2025 Full Year Spend' = ```
+			CALCULATE ( [Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), 'Calendar'[Year] = 2025 )
+			```
+		formatString: \$#,0
+		displayFolder: Spend by Year
+
+	/// 2026 through the latest invoice, whatever period is picked.
+	measure '2026 Spend to Date' = ```
+			CALCULATE ( [Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), 'Calendar'[Year] = 2026 )
+			```
+		formatString: \$#,0
+		displayFolder: Spend by Year
+
+	/// 2025 through the same day of the year.
+	measure '2025 Spend, Same Days' = ```
+			VAR _Last = EDATE ( [Latest Invoice Date], -12 )
+			RETURN
+			    CALCULATE (
+			        [Spend (All Dates)],
+			        REMOVEFILTERS ( 'Calendar' ),
+			        'Calendar'[Year] = 2025,
+			        KEEPFILTERS ( Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Spend by Year
+
+	/// 2026 against the same days of 2025.
+	measure '2026 Change %' = ```
+			DIVIDE ( [2026 Spend to Date] - [2025 Spend, Same Days], [2025 Spend, Same Days] )
+			```
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Spend by Year
+
+	/// 1 is the largest supplier in the current selection.
+	measure 'Supplier Rank' = ```
+			IF (
+			    HASONEVALUE ( Supplier[Supplier] ) && NOT ISBLANK ( [Spend] ),
+			    RANKX ( ALLSELECTED ( Supplier ), [Spend],, DESC )
+			)
+			```
+		formatString: 0
+		displayFolder: Suppliers
+
+	/// Supplier with the most spend.
+	measure 'Top Supplier' = ```
+			MAXX ( TOPN ( 1, ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), [@Spend], DESC ), Supplier[Supplier] )
+			```
+		displayFolder: Suppliers
+
+	/// Spend with the largest supplier.
+	measure 'Top Supplier Spend' = ```
+			MAXX ( ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), [@Spend] )
+			```
+		formatString: \$#,0
+		displayFolder: Suppliers
+
+	/// Share of spend with the ten largest suppliers.
+	measure 'Top 10 Share' = ```
+			VAR _Top = TOPN ( 10, ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), [@Spend], DESC )
+			RETURN
+			    DIVIDE ( SUMX ( _Top, [@Spend] ), [Spend] )
+			```
+		formatString: 0.0%
+		displayFolder: Suppliers
+
+	/// Share of spend with the largest 1, 5, 10, and so on.
+	measure 'Top Group Share' = ```
+			VAR _Count = MAX ( 'Top Group'[Number of Suppliers] )
+			VAR _Top = TOPN ( _Count, ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), [@Spend], DESC )
+			RETURN
+			    DIVIDE ( SUMX ( _Top, [@Spend] ), [Spend] )
+			```
+		formatString: 0%
+		displayFolder: Suppliers
+
+	/// How many suppliers it takes to reach 80% of spend.
+	measure 'Suppliers for 80%' = ```
+			VAR _All = ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] )
+			VAR _Goal = 0.8 * SUMX ( _All, [@Spend] )
+			VAR _Running =
+			    ADDCOLUMNS (
+			        _All,
+			        "@Larger", VAR _This = [@Spend] RETURN SUMX ( FILTER ( _All, [@Spend] > _This ), [@Spend] )
+			    )
+			RETURN
+			    COUNTROWS ( FILTER ( _Running, [@Larger] < _Goal && [@Spend] > 0 ) )
+			```
+		formatString: #,0
+		displayFolder: Suppliers
+
+	/// Suppliers with less than $50,000 of spend.
+	measure 'Small Suppliers' = ```
+			COUNTROWS ( FILTER ( ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), NOT ISBLANK ( [@Spend] ) && [@Spend] < 50000 ) )
+			```
+		formatString: #,0
+		displayFolder: Suppliers
+
+	/// Spend with those suppliers.
+	measure 'Small Supplier Spend' = ```
+			SUMX ( FILTER ( ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), NOT ISBLANK ( [@Spend] ) && [@Spend] < 50000 ), [@Spend] )
+			```
+		formatString: \$#,0
+		displayFolder: Suppliers
+
+	/// Used by the supplier map, so it stays readable.
+	measure 'Spend, Top 10 Suppliers' = ```
+			IF ( [Supplier Rank] <= 10 && NOT ISBLANK ( [Supplier Rank] ), [Spend] )
+			```
+		formatString: \$#,0
+		displayFolder: Suppliers
+
+	/// Darkest for the three largest suppliers.
+	measure 'Supplier Color' = ```
+			SWITCH ( TRUE (), [Supplier Rank] <= 3, "#2B6679", [Supplier Rank] <= 7, "#36798F", "#556575" )
+			```
+		displayFolder: Suppliers
+
+	/// Spend that names a contract in force on the invoice date. Ignores the period.
+	measure 'On Contract Spend (All Dates)' = ```
+			CALCULATE ( SUM ( Spend[Amount] ), KEEPFILTERS ( Spend[Contract Status] = "On Contract" ) )
+			```
+		formatString: \$#,0
+		displayFolder: All Dates
+
+	/// Spend that names a contract in force on the invoice date.
+	measure 'On Contract Spend' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        [On Contract Spend (All Dates)],
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Spend that names a contract in force on the invoice date. Same days one year earlier.
+	measure 'On Contract Spend Last Year' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			VAR _Days =
+			    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+			VAR _YearEarlier =
+			    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+			RETURN
+			    IF (
+			        [Has Earlier Year],
+			        CALCULATE ( [On Contract Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Spend that names a contract after its end date. Ignores the period.
+	measure 'Expired Contract Spend (All Dates)' = ```
+			CALCULATE ( SUM ( Spend[Amount] ), KEEPFILTERS ( Spend[Contract Status] = "Expired Contract" ) )
+			```
+		formatString: \$#,0
+		displayFolder: All Dates
+
+	/// Spend that names a contract after its end date.
+	measure 'Expired Contract Spend' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        [Expired Contract Spend (All Dates)],
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Spend that names a contract after its end date. Same days one year earlier.
+	measure 'Expired Contract Spend Last Year' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			VAR _Days =
+			    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+			VAR _YearEarlier =
+			    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+			RETURN
+			    IF (
+			        [Has Earlier Year],
+			        CALCULATE ( [Expired Contract Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Spend that names no contract. Ignores the period.
+	measure 'No Contract Spend (All Dates)' = ```
+			CALCULATE ( SUM ( Spend[Amount] ), KEEPFILTERS ( Spend[Contract Status] = "No Contract" ) )
+			```
+		formatString: \$#,0
+		displayFolder: All Dates
+
+	/// Spend that names no contract.
+	measure 'No Contract Spend' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        [No Contract Spend (All Dates)],
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Spend that names no contract. Same days one year earlier.
+	measure 'No Contract Spend Last Year' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			VAR _Days =
+			    FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] >= _First && 'Calendar'[Date] <= _Last )
+			VAR _YearEarlier =
+			    TREATAS ( SELECTCOLUMNS ( _Days, "@Day", EDATE ( 'Calendar'[Date], -12 ) ), 'Calendar'[Date] )
+			RETURN
+			    IF (
+			        [Has Earlier Year],
+			        CALCULATE ( [No Contract Spend (All Dates)], REMOVEFILTERS ( 'Calendar' ), _YearEarlier )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Share of spend on a contract in force.
+	measure 'On Contract %' = ```
+			DIVIDE ( [On Contract Spend] + 0, [Spend] )
+			```
+		formatString: 0.0%
+		displayFolder: Contracts
+
+	/// Same days one year earlier.
+	measure 'On Contract % Last Year' = ```
+			DIVIDE ( [On Contract Spend Last Year], [Spend Last Year] )
+			```
+		formatString: 0.0%
+		displayFolder: Contracts
+
+	/// The 12 months up to the latest invoice, whatever period is picked.
+	measure 'Spend Last 12 Months' = ```
+			VAR _Last = [Latest Invoice Date]
+			RETURN
+			    CALCULATE (
+			        [Spend (All Dates)],
+			        REMOVEFILTERS ( 'Calendar' ),
+			        Spend[Invoice Date] > EDATE ( _Last, -12 )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Contracts used in the last 12 months that end in the next 90 days.
+	measure 'Contracts Ending' = ```
+			VAR _Last = [Latest Invoice Date]
+			VAR _Ending =
+			    FILTER ( Contract, Contract[End Date] > _Last && Contract[End Date] <= _Last + 90 )
+			RETURN
+			    COUNTROWS ( FILTER ( _Ending, [Spend Last 12 Months] > 0 ) )
+			```
+		formatString: #,0
+		displayFolder: Contracts
+
+	/// The last 12 months of spend on contracts that end in the next 90 days.
+	measure 'Spend on Ending Contracts' = ```
+			VAR _Last = [Latest Invoice Date]
+			VAR _Ending =
+			    FILTER ( Contract, Contract[End Date] > _Last && Contract[End Date] <= _Last + 90 )
+			RETURN
+			    SUMX ( FILTER ( _Ending, [Spend Last 12 Months] > 0 ), [Spend Last 12 Months] )
+			```
+		formatString: \$#,0
+		displayFolder: Contracts
+
+	/// Days from the latest invoice to the end of the contract.
+	measure 'Days Left' = ```
+			IF (
+			    HASONEVALUE ( Contract[Contract ID] ) && NOT ISBLANK ( [Spend on Ending Contracts] ),
+			    INT ( MAX ( Contract[End Date] ) - [Latest Invoice Date] )
+			)
+			```
+		formatString: 0
+		displayFolder: Contracts
+
+	/// Contracts ending in 90 days where nobody has decided on a renewal.
+	measure 'Ending With No Decision' = ```
+			CALCULATE ( [Contracts Ending], KEEPFILTERS ( Contract[Renewal] = "No Decision Yet" ) )
+			```
+		formatString: #,0
+		displayFolder: Contracts
+
+	/// Same supplier, invoice number, and amount entered twice.
+	measure 'Repeated Invoices' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        CALCULATE ( COUNTROWS ( Spend ), KEEPFILTERS ( Spend[Repeated] = 1 ) ),
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: #,0
+		displayFolder: Data Checks
+
+	/// Dollars on the second copy.
+	measure 'Repeated Invoice Spend' = ```
+			VAR _First = [Period Start]
+			VAR _Last = [Period End]
+			RETURN
+			    CALCULATE (
+			        CALCULATE ( SUM ( Spend[Amount] ), KEEPFILTERS ( Spend[Repeated] = 1 ) ),
+			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
+			    )
+			```
+		formatString: \$#,0
+		displayFolder: Data Checks
+
+	/// Money returned by suppliers, shown as a positive number.
+	measure 'Credits' = ```
+			-1 * CALCULATE ( [Spend], KEEPFILTERS ( Spend[Line Type] = "Credit" ) )
+			```
+		formatString: \$#,0
+		displayFolder: Data Checks
+
+	/// Latest invoice from each source system.
+	measure 'Source Latest Invoice' = ```
+			CALCULATE ( MAX ( Spend[Invoice Date] ), REMOVEFILTERS ( 'Calendar' ) )
+			```
+		formatString: mmm d, yyyy
+		displayFolder: Data Checks
+
+	/// Spend without a purchase order number.
+	measure 'No PO Spend' = ```
+			CALCULATE ( [Spend], KEEPFILTERS ( ISBLANK ( Spend[PO Number] ) ) )
+			```
+		formatString: \$#,0
+		displayFolder: Data Checks
+
+	/// Spend, shortened for a card.
+	measure 'Spend Card' = ```
+			VAR _Value = [Spend] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Average Invoice, shortened for a card.
+	measure 'Average Invoice Card' = ```
+			VAR _Value = [Average Invoice] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Expired Contract Spend, shortened for a card.
+	measure 'Expired Contract Spend Card' = ```
+			VAR _Value = [Expired Contract Spend] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Credits, shortened for a card.
+	measure 'Credits Card' = ```
+			VAR _Value = [Credits] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Repeated Invoice Spend, shortened for a card.
+	measure 'Repeated Invoice Spend Card' = ```
+			VAR _Value = [Repeated Invoice Spend] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Top Supplier Spend, shortened for a card.
+	measure 'Top Supplier Spend Card' = ```
+			VAR _Value = [Top Supplier Spend] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Small Supplier Spend, shortened for a card.
+	measure 'Small Supplier Spend Card' = ```
+			VAR _Value = [Small Supplier Spend] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Spend on Ending Contracts, shortened for a card.
+	measure 'Spend on Ending Contracts Card' = ```
+			VAR _Value = [Spend on Ending Contracts] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// No PO Spend, shortened for a card.
+	measure 'No PO Spend Card' = ```
+			VAR _Value = [No PO Spend] + 0
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Expired and no-contract spend together, shortened for a card.
+	measure 'Not on Contract Card' = ```
+			VAR _Value = [Expired Contract Spend] + [No Contract Spend]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Value ) >= 1000000000, FORMAT ( _Value / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Value ) >= 1000000, FORMAT ( _Value / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Value ) >= 1000, FORMAT ( _Value / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Value, "$#,0" )
+			    )
+			```
+		displayFolder: Cards
+
+	/// Comparison under spend.
+	measure 'Spend Note' = ```
+			VAR _Before = [Spend Last Year]
+			VAR _Change = DIVIDE ( [Spend] - _Before, _Before )
+			RETURN
+			    IF (
+			        ISBLANK ( _Before ) || NOT [Has Earlier Year],
+			        "No Earlier Year to Compare",
+			        SWITCH (
+			            TRUE (),
+			            ABS ( _Change ) < 0.0005, "Same as Last Year",
+			            _Change >= 2, "▲ " & FORMAT ( 1 + _Change, "0.0" ) & "x Last Year",
+			            IF ( _Change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _Change ), "0.0%" ) & " vs Last Year"
+			        )
+			    )
+			```
+		displayFolder: Notes
+
+	/// Comparison under suppliers.
+	measure 'Suppliers Note' = ```
+			VAR _Before = [Suppliers Last Year]
+			VAR _Change = DIVIDE ( [Suppliers] - _Before, _Before )
+			RETURN
+			    IF (
+			        ISBLANK ( _Before ) || NOT [Has Earlier Year],
+			        "No Earlier Year to Compare",
+			        SWITCH (
+			            TRUE (),
+			            ABS ( _Change ) < 0.0005, "Same as Last Year",
+			            _Change >= 2, "▲ " & FORMAT ( 1 + _Change, "0.0" ) & "x Last Year",
+			            IF ( _Change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _Change ), "0.0%" ) & " vs Last Year"
+			        )
+			    )
+			```
+		displayFolder: Notes
+
+	/// Comparison under invoices.
+	measure 'Invoices Note' = ```
+			VAR _Before = [Invoices Last Year]
+			VAR _Change = DIVIDE ( [Invoices] - _Before, _Before )
+			RETURN
+			    IF (
+			        ISBLANK ( _Before ) || NOT [Has Earlier Year],
+			        "No Earlier Year to Compare",
+			        SWITCH (
+			            TRUE (),
+			            ABS ( _Change ) < 0.0005, "Same as Last Year",
+			            _Change >= 2, "▲ " & FORMAT ( 1 + _Change, "0.0" ) & "x Last Year",
+			            IF ( _Change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _Change ), "0.0%" ) & " vs Last Year"
+			        )
+			    )
+			```
+		displayFolder: Notes
+
+	/// Comparison under average invoice.
+	measure 'Average Invoice Note' = ```
+			VAR _Before = [Average Invoice Last Year]
+			VAR _Change = DIVIDE ( [Average Invoice] - _Before, _Before )
+			RETURN
+			    IF (
+			        ISBLANK ( _Before ) || NOT [Has Earlier Year],
+			        "No Earlier Year to Compare",
+			        SWITCH (
+			            TRUE (),
+			            ABS ( _Change ) < 0.0005, "Same as Last Year",
+			            _Change >= 2, "▲ " & FORMAT ( 1 + _Change, "0.0" ) & "x Last Year",
+			            IF ( _Change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _Change ), "0.0%" ) & " vs Last Year"
+			        )
+			    )
+			```
+		displayFolder: Notes
+
+	/// Comparison under on contract %.
+	measure 'On Contract Note' = ```
+			VAR _Before = [On Contract % Last Year]
+			VAR _Change = ( [On Contract %] - _Before ) * 100
+			RETURN
+			    IF (
+			        ISBLANK ( _Before ) || NOT [Has Earlier Year],
+			        "No Earlier Year to Compare",
+			        SWITCH (
+			            TRUE (),
+			            ABS ( _Change ) < 0.05, "Same as Last Year",
+			            IF ( _Change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _Change ), "0.0" ) & " Points vs Last Year"
+			        )
+			    )
+			```
+		displayFolder: Notes
+
+	/// Comparison under expired contract spend.
+	measure 'Expired Note' = ```
+			VAR _Before = [Expired Contract Spend Last Year]
+			VAR _Change = DIVIDE ( [Expired Contract Spend] - _Before, _Before )
+			RETURN
+			    IF (
+			        ISBLANK ( _Before ) || NOT [Has Earlier Year],
+			        "No Earlier Year to Compare",
+			        SWITCH (
+			            TRUE (),
+			            ABS ( _Change ) < 0.0005, "Same as Last Year",
+			            _Change >= 2, "▲ " & FORMAT ( 1 + _Change, "0.0" ) & "x Last Year",
+			            IF ( _Change >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _Change ), "0.0%" ) & " vs Last Year"
+			        )
+			    )
+			```
+		displayFolder: Notes
+
+	/// Size of the largest supplier.
+	measure 'Top Supplier Note' = ```
+			[Top Supplier Spend Card] & ", " & FORMAT ( DIVIDE ( [Top Supplier Spend], [Spend] ), "0.0%" ) & " of Spend"
+			```
+		displayFolder: Notes
+
+	/// Text under the top 10 share.
+	measure 'Top 10 Note' = ```
+			"Largest 10 of " & FORMAT ( [Suppliers], "#,0" )
+			```
+		displayFolder: Notes
+
+	/// Text under the 80% count.
+	measure 'Suppliers for 80% Note' = ```
+			FORMAT ( DIVIDE ( [Suppliers for 80%], [Suppliers] ), "0%" ) & " of All Suppliers"
+			```
+		displayFolder: Notes
+
+	/// Text under small suppliers.
+	measure 'Small Suppliers Note' = ```
+			FORMAT ( DIVIDE ( [Small Supplier Spend], [Spend] ), "0.0%" ) & " of Spend"
+			```
+		displayFolder: Notes
+
+	/// Text under spend not on contract.
+	measure 'Not on Contract Note' = ```
+			FORMAT ( 1 - [On Contract %], "0.0%" ) & " of Spend"
+			```
+		displayFolder: Notes
+
+	/// Text under contracts ending soon.
+	measure 'Contracts Ending Note' = ```
+			[Spend on Ending Contracts Card] & " in the Last 12 Months"
+			```
+		displayFolder: Notes
+
+	/// Subcategory with the most spend.
+	measure 'Largest Subcategory' = ```
+			MAXX ( TOPN ( 1, ADDCOLUMNS ( VALUES ( Category[Subcategory] ), "@Spend", [Spend] ), [@Spend], DESC ), Category[Subcategory] )
+			```
+		displayFolder: Notes
+
+	/// Size of the largest subcategory.
+	measure 'Largest Subcategory Note' = ```
+			VAR _Top = MAXX ( ADDCOLUMNS ( VALUES ( Category[Subcategory] ), "@Spend", [Spend] ), [@Spend] )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Top ) >= 1000000000, FORMAT ( _Top / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Top ) >= 1000000, FORMAT ( _Top / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Top ) >= 1000, FORMAT ( _Top / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Top, "$#,0" )
+			    ) & ", " & FORMAT ( DIVIDE ( _Top, [Spend] ), "0.0%" ) & " of Spend"
+			```
+		displayFolder: Notes
+
+	/// Dollars on repeated invoices.
+	measure 'Repeated Note' = ```
+			[Repeated Invoice Spend Card] & " on the Second Copy"
+			```
+		displayFolder: Notes
+
+	/// Text under credits.
+	measure 'Credits Note' = ```
+			"Already Taken Out of Spend"
+			```
+		displayFolder: Notes
+
+	/// Share without a purchase order.
+	measure 'No PO Note' = ```
+			FORMAT ( DIVIDE ( [No PO Spend], [Spend] ), "0%" ) & " of Spend"
+			```
+		displayFolder: Notes
+
+	/// The filters in use, shown under a title.
+	measure 'Filter Note' = ```
+			[Period Name]
+			    & IF ( ISFILTERED ( Category[Category] ), " - " & SELECTEDVALUE ( Category[Category], "Several Categories" ), " - All Categories" )
+			    & IF ( ISFILTERED ( Source[Source System] ), ", " & SELECTEDVALUE ( Source[Source System], "Several Sources" ), ", All Sources" )
+			```
+		displayFolder: Notes
+
+	/// Sentence at the top of the overview.
+	measure 'Overview Headline' = ```
+			VAR _Change = [Change %]
+			VAR _Spend = [Spend]
+			VAR _SpendText =
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Spend ) >= 1000000000, FORMAT ( _Spend / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Spend ) >= 1000000, FORMAT ( _Spend / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Spend ) >= 1000, FORMAT ( _Spend / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Spend, "$#,0" )
+			    )
+			VAR _Moves =
+			    ADDCOLUMNS ( VALUES ( Category[Category] ), "@Move", [Change in Spend], "@Spend", [Spend] )
+			VAR _Leader =
+			    TOPN ( 1, _Moves, IF ( _Change >= 0, [@Move], - [@Move] ), DESC )
+			VAR _Move = ABS ( MAXX ( _Leader, [@Move] ) )
+			VAR _Up = MAXX ( _Leader, [@Move] ) >= 0
+			VAR _MoveText =
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _Move ) >= 1000000000, FORMAT ( _Move / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _Move ) >= 1000000, FORMAT ( _Move / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _Move ) >= 1000, FORMAT ( _Move / 1000, "$#,0" ) & "K",
+			        FORMAT ( _Move, "$#,0" )
+			    )
+			VAR _Largest = TOPN ( 1, _Moves, [@Spend], DESC )
+			RETURN
+			    IF (
+			        ISBLANK ( _Change ),
+			        "Spend was " & _SpendText & " " & [Period Phrase] & ". The largest category was " & MAXX ( _Largest, Category[Category] ) & ".",
+			        IF (
+			            ABS ( _Change ) < 0.0005,
+			            "Spend was about the same as last year at " & _SpendText,
+			            "Spend " & IF ( _Change >= 0, "rose ", "fell " ) & FORMAT ( ABS ( _Change ), "0.0%" ) & " to " & _SpendText
+			        ) & " " & [Period Phrase] & ". "
+			            & IF (
+			                COUNTROWS ( FILTER ( _Moves, NOT ISBLANK ( [@Spend] ) ) ) = 1,
+			                [Top Supplier] & " was the largest supplier, with " & [Top Supplier Spend Card] & ".",
+			                MAXX ( _Leader, Category[Category] ) & " moved the most, " & IF ( _Up, "up ", "down " ) & _MoveText & "."
+			            )
+			    )
+			```
+		displayFolder: Headlines
+
+	/// Sentence on the welcome page, always this year.
+	measure 'Welcome Headline' = ```
+			CALCULATE ( [Overview Headline], Period[Period] = "This Year" )
+			```
+		displayFolder: Headlines
+
+	/// Sentence at the top of the suppliers page.
+	measure 'Suppliers Headline' = ```
+			VAR _Need = [Suppliers for 80%]
+			RETURN
+			    FORMAT ( _Need, "#,0" ) & " of " & FORMAT ( [Suppliers], "#,0" ) & " suppliers make up 80% of spend. The largest, " & [Top Supplier] & ", holds " & FORMAT ( DIVIDE ( [Top Supplier Spend], [Spend] ), "0.0%" ) & "."
+			```
+		displayFolder: Headlines
+
+	/// Sentence at the top of the categories page.
+	measure 'Categories Headline' = ```
+			VAR _Table =
+			    ADDCOLUMNS ( VALUES ( Category[Subcategory] ), "@Move", [Change in Spend] )
+			VAR _Up = TOPN ( 1, _Table, [@Move], DESC )
+			VAR _Down = TOPN ( 1, _Table, [@Move], ASC )
+			VAR _UpMove = MAXX ( _Up, [@Move] )
+			VAR _DownMove = ABS ( MINX ( _Down, [@Move] ) )
+			VAR _UpText =
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _UpMove ) >= 1000000000, FORMAT ( _UpMove / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _UpMove ) >= 1000000, FORMAT ( _UpMove / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _UpMove ) >= 1000, FORMAT ( _UpMove / 1000, "$#,0" ) & "K",
+			        FORMAT ( _UpMove, "$#,0" )
+			    )
+			VAR _DownText =
+			    SWITCH (
+			        TRUE (),
+			        ABS ( _DownMove ) >= 1000000000, FORMAT ( _DownMove / 1000000000, "$#,0.00" ) & "B",
+			        ABS ( _DownMove ) >= 1000000, FORMAT ( _DownMove / 1000000, "$#,0.0" ) & "M",
+			        ABS ( _DownMove ) >= 1000, FORMAT ( _DownMove / 1000, "$#,0" ) & "K",
+			        FORMAT ( _DownMove, "$#,0" )
+			    )
+			RETURN
+			    IF (
+			        ISBLANK ( [Change in Spend] ),
+			        [Largest Subcategory] & " was the largest subcategory " & [Period Phrase] & ".",
+			        IF ( _UpMove > 0, MAXX ( _Up, Category[Subcategory] ) & " grew the most, up " & _UpText & ". ", "No subcategory grew. " )
+			            & IF ( MINX ( _Down, [@Move] ) < 0, MINX ( _Down, Category[Subcategory] ) & " fell the most, down " & _DownText & ".", "None fell." )
+			    )
+			```
+		displayFolder: Headlines
+
+	/// Sentence at the top of the contracts page.
+	measure 'Contracts Headline' = ```
+			VAR _Count = [Contracts Ending] + 0
+			VAR _Open = [Ending With No Decision] + 0
+			RETURN
+			    FORMAT ( [On Contract %], "0%" ) & " of spend was on a contract in force. " & FORMAT ( _Count, "0" ) & IF ( _Count = 1, " contract ends", " contracts end" ) & " in the next 90 days, and " & FORMAT ( _Open, "0" ) & IF ( _Open = 1, " has", " have" ) & " no renewal decision."
+			```
+		displayFolder: Headlines
+
+	/// The categories sentence for the welcome page, always this year.
+	measure 'Welcome Categories' = ```
+			CALCULATE ( [Categories Headline], Period[Period] = "This Year" )
+			```
+		displayFolder: Headlines
+
+	/// The suppliers sentence for the welcome page, always this year.
+	measure 'Welcome Suppliers' = ```
+			CALCULATE ( [Suppliers Headline], Period[Period] = "This Year" )
+			```
+		displayFolder: Headlines
+
+	/// The contracts sentence for the welcome page, always this year.
+	measure 'Welcome Contracts' = ```
+			CALCULATE ( [Contracts Headline], Period[Period] = "This Year" )
+			```
+		displayFolder: Headlines
+
+	/// Latest invoice date, as text.
+	measure 'Data Through' = ```
+			FORMAT ( [Latest Invoice Date], "mmm d, yyyy" )
+			```
+		displayFolder: Refresh
+
+	/// Date of the last refresh, Pacific time.
+	measure 'Last Refresh' = ```
+			FORMAT ( MAX ( 'Refresh'[Refreshed At] ), "mmm d, yyyy" )
+			```
+		displayFolder: Refresh
+
+	/// Line at the bottom of the page menu.
+	measure 'Refresh Line' = ```
+			"Invoices through " & SUBSTITUTE ( [Data Through], " ", UNICHAR ( 160 ) ) & " Refreshed " & SUBSTITUTE ( [Last Refresh], " ", UNICHAR ( 160 ) )
+			```
+		displayFolder: Refresh
+
+	column Blank
+		isHidden
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Blank
+
+	partition 'Key Measures' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Blank = text], {{null}})
+				in
+				    Source
