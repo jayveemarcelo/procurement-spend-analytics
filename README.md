@@ -6,6 +6,8 @@ Spend reached $502.1 million in 2026, up 8.0%, across 814 suppliers. 71.0% of it
 
 [**See the Live Report**](https://app.powerbi.com/view?r=eyJrIjoiOTQ3MDIyOTAtZjhjMC00ZDQyLWE0MmItZmRiMmE1Y2YzY2RlIiwidCI6IjBiNTNiZjNhLTcyMTAtNDdlOC1iZGRhLWZhMWNhYmRiNTNlYSJ9) in your browser. No sign-in is needed.
 
+![The Spend Overview page. Spend rose 8.0% to $502.1 million in 2026, across 814 suppliers, with 71.0% on contract.](images/overview.webp)
+
 The data is generated. No real company or supplier is behind the numbers.
 
 ## What the Report Shows
