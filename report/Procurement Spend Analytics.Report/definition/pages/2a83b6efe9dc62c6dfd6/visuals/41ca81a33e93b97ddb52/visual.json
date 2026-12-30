@@ -17,21 +17,6 @@
           "projections": [
             {
               "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Key Measures"
-                    }
-                  },
-                  "Property": "Supplier Rank"
-                }
-              },
-              "queryRef": "Key Measures.Supplier Rank",
-              "nativeQueryRef": "Supplier Rank",
-              "displayName": "Rank"
-            },
-            {
-              "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
@@ -44,6 +29,21 @@
               "queryRef": "Supplier.Supplier",
               "nativeQueryRef": "Supplier",
               "displayName": "Supplier"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Key Measures"
+                    }
+                  },
+                  "Property": "Supplier Rank"
+                }
+              },
+              "queryRef": "Key Measures.Supplier Rank",
+              "nativeQueryRef": "Supplier Rank",
+              "displayName": "Rank"
             },
             {
               "field": {

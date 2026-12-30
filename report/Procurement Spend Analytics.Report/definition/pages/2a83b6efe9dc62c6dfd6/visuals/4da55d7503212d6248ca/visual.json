@@ -3,9 +3,9 @@
   "name": "4da55d7503212d6248ca",
   "position": {
     "x": 811,
-    "y": 486,
+    "y": 544,
     "z": 19000,
-    "height": 218,
+    "height": 160,
     "width": 453,
     "tabOrder": 19000
   },
@@ -206,7 +206,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'How Concentrated Is Spend?'"
+                  "Value": "'Share of Spend Held by the Largest Suppliers'"
                 }
               }
             }
@@ -219,14 +219,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Share of spend held by the largest suppliers'"
+                  "Value": "false"
                 }
               }
             }
@@ -273,7 +266,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'How Concentrated Is Spend?. Share of spend held by the largest suppliers'"
+                  "Value": "'Share of Spend Held by the Largest Suppliers'"
                 }
               }
             }

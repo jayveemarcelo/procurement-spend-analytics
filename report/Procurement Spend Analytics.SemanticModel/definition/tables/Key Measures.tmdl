@@ -291,7 +291,7 @@ table 'Key Measures'
 
 	/// Suppliers with less than $50,000 of spend.
 	measure 'Small Suppliers' = ```
-			COUNTROWS ( FILTER ( ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), NOT ISBLANK ( [@Spend] ) && [@Spend] < 50000 ) )
+			COUNTROWS ( FILTER ( ADDCOLUMNS ( VALUES ( Supplier[Supplier] ), "@Spend", [Spend] ), NOT ISBLANK ( [@Spend] ) && [@Spend] < 50000 ) ) + 0
 			```
 		formatString: #,0
 		displayFolder: Suppliers
@@ -303,17 +303,11 @@ table 'Key Measures'
 		formatString: \$#,0
 		displayFolder: Suppliers
 
-	/// Used by the supplier map, so it stays readable.
+	/// Keeps the chart to the ten largest suppliers.
 	measure 'Spend, Top 10 Suppliers' = ```
 			IF ( [Supplier Rank] <= 10 && NOT ISBLANK ( [Supplier Rank] ), [Spend] )
 			```
 		formatString: \$#,0
-		displayFolder: Suppliers
-
-	/// Darkest for the three largest suppliers.
-	measure 'Supplier Color' = ```
-			SWITCH ( TRUE (), [Supplier Rank] <= 3, "#2B6679", [Supplier Rank] <= 7, "#36798F", "#556575" )
-			```
 		displayFolder: Suppliers
 
 	/// Spend that names a contract in force on the invoice date. Ignores the period.
@@ -460,7 +454,7 @@ table 'Key Measures'
 			VAR _Ending =
 			    FILTER ( Contract, Contract[End Date] > _Last && Contract[End Date] <= _Last + 90 )
 			RETURN
-			    COUNTROWS ( FILTER ( _Ending, [Spend Last 12 Months] > 0 ) )
+			    COUNTROWS ( FILTER ( _Ending, [Spend Last 12 Months] > 0 ) ) + 0
 			```
 		formatString: #,0
 		displayFolder: Contracts
@@ -501,7 +495,7 @@ table 'Key Measures'
 			    CALCULATE (
 			        CALCULATE ( COUNTROWS ( Spend ), KEEPFILTERS ( Spend[Repeated] = 1 ) ),
 			        KEEPFILTERS ( Spend[Invoice Date] >= _First && Spend[Invoice Date] <= _Last )
-			    )
+			    ) + 0
 			```
 		formatString: #,0
 		displayFolder: Data Checks
@@ -807,7 +801,7 @@ table 'Key Measures'
 
 	/// Text under small suppliers.
 	measure 'Small Suppliers Note' = ```
-			FORMAT ( DIVIDE ( [Small Supplier Spend], [Spend] ), "0.0%" ) & " of Spend"
+			FORMAT ( DIVIDE ( [Small Supplier Spend] + 0, [Spend] ), "0.0%" ) & " of Spend"
 			```
 		displayFolder: Notes
 
@@ -857,7 +851,7 @@ table 'Key Measures'
 
 	/// Share without a purchase order.
 	measure 'No PO Note' = ```
-			FORMAT ( DIVIDE ( [No PO Spend], [Spend] ), "0%" ) & " of Spend"
+			FORMAT ( DIVIDE ( [No PO Spend] + 0, [Spend] ), "0%" ) & " of Spend"
 			```
 		displayFolder: Notes
 
@@ -923,8 +917,14 @@ table 'Key Measures'
 	/// Sentence at the top of the suppliers page.
 	measure 'Suppliers Headline' = ```
 			VAR _Need = [Suppliers for 80%]
+			VAR _Count = [Suppliers]
 			RETURN
-			    FORMAT ( _Need, "#,0" ) & " of " & FORMAT ( [Suppliers], "#,0" ) & " suppliers make up 80% of spend. The largest, " & [Top Supplier] & ", holds " & FORMAT ( DIVIDE ( [Top Supplier Spend], [Spend] ), "0.0%" ) & "."
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( _Count ), "No spend matches these filters.",
+			        _Count = 1, [Top Supplier] & " received " & [Spend Card] & " " & [Period Phrase] & ", " & FORMAT ( [On Contract %], "0.0%" ) & " of it on a contract.",
+			        FORMAT ( _Need, "#,0" ) & " of " & FORMAT ( [Suppliers], "#,0" ) & " suppliers make up 80% of spend. The largest, " & [Top Supplier] & ", holds " & FORMAT ( DIVIDE ( [Top Supplier Spend], [Spend] ), "0.0%" ) & "."
+			    )
 			```
 		displayFolder: Headlines
 

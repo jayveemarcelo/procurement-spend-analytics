@@ -4,7 +4,7 @@
 
 Spend reached $502.1 million in 2026, up 8.0%, across 814 suppliers. 71.0% of it was on a contract in force that day.
 
-[**See the Live Report**](https://app.powerbi.com/view?r=eyJrIjoiOTQ3MDIyOTAtZjhjMC00ZDQyLWE0MmItZmRiMmE1Y2YzY2RlIiwidCI6IjBiNTNiZjNhLTcyMTAtNDdlOC1iZGRhLWZhMWNhYmRiNTNlYSJ9) in your browser. No sign-in is needed.
+[**See the Live Report**](https://jayveemarcelo.com/work/procurement-spend) on my site, along with how I built it.
 
 ![The Spend Overview page. Spend rose 8.0% to $502.1 million in 2026, across 814 suppliers, with 71.0% on contract.](images/overview.webp)
 
@@ -15,6 +15,8 @@ The data is generated. No real company or supplier is behind the numbers.
 - **Technology drove the increase.** It grew $28.2 million, while Professional Services fell $9.8 million and Marketing fell $5.2 million.
 - **Expired contracts are the new problem.** Spend on contracts that had already ended went from $2.0 million to $23.6 million. Spend with no contract at all fell slightly, to $122.1 million.
 - **A few suppliers matter most.** 157 of the 814 suppliers make up 80% of spend.
+
+![The Contracts page. 71% of spend was on a contract in force, and spend on expired contracts reached $23.6 million.](images/contracts.webp)
 
 ## What's Here
 
