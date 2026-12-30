@@ -76,3 +76,7 @@ python data/run.py
 - It shows a method. It says nothing about a real company's spending.
 - Spend is invoices minus credits, by invoice date. 2026 runs through December 28 and is compared with the same days in 2025.
 - Repeated invoices are counted and shown. They aren't removed.
+
+## Rights
+
+© 2026 Jayvee Marcelo. All rights reserved. You're welcome to download the files and look through them. Please ask me before you reuse or republish them.
